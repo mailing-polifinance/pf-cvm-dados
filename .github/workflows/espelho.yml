@@ -1,0 +1,43 @@
+name: Atualizar espelho CVM
+
+on:
+  schedule:
+    - cron: "17 9 * * 1"        # segundas, 06:17 (Brasília)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: espelho
+  cancel-in-progress: false
+
+jobs:
+  espelho:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Baixar a CVM e fatiar por companhia
+        run: python3 tools/build_mirror.py --out "$RUNNER_TEMP/dados" --anos "2016-$(date +%Y)" --cache "$RUNNER_TEMP/cache"
+
+      - name: Conferir antes de publicar
+        run: python3 tools/check_mirror.py "$RUNNER_TEMP/dados"
+
+      - name: Publicar na branch dados (um commit só, sem histórico)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp tools/README_dados.md "$RUNNER_TEMP/dados/README.md"
+          cd "$RUNNER_TEMP/dados"
+          git init -q -b dados
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch -q --depth 1 origin dados || true      # reaproveita blobs iguais: o push só manda o que mudou
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "CVM $(date -u +%F)"
+          git push -q -f origin dados
