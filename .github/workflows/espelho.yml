@@ -10,6 +10,8 @@ on:
 
 permissions:
   contents: write
+  actions: write                 # keepalive: reativa o próprio agendamento
+  issues: write                  # abre issue (e-mail para o dono) se falhar
 
 concurrency:
   group: espelho
@@ -18,26 +20,58 @@ concurrency:
 jobs:
   espelho:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
 
+      - name: Keepalive (o GitHub desliga agendamentos após 60 dias sem atividade)
+        run: gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/espelho.yml/enable" || true
+
       - name: Baixar a CVM e fatiar por companhia
-        run: python3 tools/build_mirror.py --out "$RUNNER_TEMP/dados" --anos "2016-$(date +%Y)" --cache "$RUNNER_TEMP/cache"
+        run: |
+          for i in 1 2 3; do
+            python3 tools/build_mirror.py --out "$RUNNER_TEMP/dados" --anos "2016-$(date +%Y)" --cache "$RUNNER_TEMP/cache" && break
+            [ "$i" = 3 ] && exit 1
+            echo "tentativa $i falhou"; sleep 300
+          done
+
+      - name: Macro (Banco Central SGS + Focus; EUA via FRED)
+        continue-on-error: true
+        run: python3 tools/build_macro.py --out "$RUNNER_TEMP/dados/macro.json"
+
+      - name: SEC EDGAR (empresas fora da CVM)
+        continue-on-error: true
+        env:
+          SEC_CONTATO: ${{ vars.SEC_CONTATO }}
+        run: python3 tools/build_sec.py --out "$RUNNER_TEMP/dados" --cache "$RUNNER_TEMP/cache-sec"
+
+      - name: Reaproveitar a última versão boa do que falhou (Macro/SEC)
+        run: |
+          cd "$RUNNER_TEMP/dados"
+          git init -q -b dados
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch -q --depth 1 origin dados || true      # reaproveita blobs iguais: o push só manda o que mudou
+          if git rev-parse -q --verify FETCH_HEAD >/dev/null; then
+            [ -f macro.json ] || git checkout FETCH_HEAD -- macro.json 2>/dev/null || true
+            [ -f sec_index.json ] || git checkout FETCH_HEAD -- sec_index.json sec 2>/dev/null || true
+          fi
 
       - name: Conferir antes de publicar
         run: python3 tools/check_mirror.py "$RUNNER_TEMP/dados"
 
       - name: Publicar na branch dados (um commit só, sem histórico)
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           cp tools/README_dados.md "$RUNNER_TEMP/dados/README.md"
           cd "$RUNNER_TEMP/dados"
-          git init -q -b dados
-          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          git fetch -q --depth 1 origin dados || true      # reaproveita blobs iguais: o push só manda o que mudou
           git add -A
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "CVM $(date -u +%F)"
           git push -q -f origin dados
+
+      - name: Avisar por issue se falhar
+        if: failure()
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Espelho falhou em $(date -u +%F)" \
+            --body "A atualização semanal falhou: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}. O pf-modelo continua usando a última versão publicada (e avisa se ela tiver mais de 21 dias)." || true

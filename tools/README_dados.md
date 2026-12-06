@@ -7,3 +7,7 @@ Gerado automaticamente por `.github/workflows/espelho.yml` (branch `main`). Não
 - `index.json`: CNPJ → nome, tickers, anos disponíveis; `meta.atualizado` = data da última atualização.
 
 Fonte: CVM — Portal de Dados Abertos (https://dados.cvm.gov.br). Dados públicos, redistribuídos sem alteração de conteúdo.
+
+Também publicados aqui (opcionais; se a fonte falhar, fica a última versão boa):
+- `macro.json`: IPCA, IGP-M, Selic, PIB, R$/US$, TJLP (Banco Central: SGS para o realizado, mediana do Boletim Focus para as projeções) e Fed Funds/CPI dos EUA (FRED).
+- `sec/<CIK>.json.gz` e `sec_index.json`: demonstrações XBRL das empresas listadas na NYSE/Nasdaq (SEC EDGAR companyfacts), filtradas para os conceitos usados pelo pf-modelo. Fonte: U.S. Securities and Exchange Commission. Dados públicos.
