@@ -3,7 +3,7 @@
 
 Para cada CNPJ grava cia/<cnpj só dígitos>/{dfp,itr}_cia_aberta_AAAA.zip com o MESMO layout dos zips
 oficiais (mesmos nomes de CSV, cabeçalho, ';', latin-1), contendo só as linhas daquela companhia e só as
-demonstrações usadas pelo pf-modelo (BPA, BPP, DRE, DFC_MD, DFC_MI, DVA; con e ind). Na raiz:
+demonstrações usadas pelo pf-modelo (BPA, BPP, DRE, DFC_MD, DFC_MI, DVA; con e ind) + composição do capital. Na raiz:
 fca_cia_aberta_AAAA.zip (só o CSV de valores mobiliários, p/ achar o CNPJ pelo ticker) e index.json.
 Zips determinísticos (data fixa): conteúdo igual -> blob igual no git.
 
@@ -50,18 +50,18 @@ def split_year(src, kind, year, out):
     per = defaultdict(dict)                      # cnpj -> {member: [linhas bytes]}
     zf = zipfile.ZipFile(src)
     names = set(zf.namelist())
-    for st in STMTS:
-        for cons in ("con", "ind"):
-            m = f"{kind}_cia_aberta_{st}_{cons}_{year}.csv"
-            if m not in names:
-                continue
-            with zf.open(m) as fh:
-                header = fh.readline()
-                cols = header.decode("latin-1").rstrip("\r\n").split(";")
-                ic = cols.index("CNPJ_CIA")
-                for line in fh:
-                    cnpj = line.split(b";", ic + 1)[ic].decode("latin-1")
-                    per[re.sub(r"\D", "", cnpj)].setdefault(m, [header]).append(line)
+    members = [f"{kind}_cia_aberta_{st}_{cons}_{year}.csv" for st in STMTS for cons in ("con", "ind")]
+    members.append(f"{kind}_cia_aberta_composicao_capital_{year}.csv")     # nº de ações (ON/PN/tesouraria)
+    for m in members:
+        if m not in names:
+            continue
+        with zf.open(m) as fh:
+            header = fh.readline()
+            cols = header.decode("latin-1").rstrip("\r\n").split(";")
+            ic = cols.index("CNPJ_CIA")
+            for line in fh:
+                cnpj = line.split(b";", ic + 1)[ic].decode("latin-1")
+                per[re.sub(r"\D", "", cnpj)].setdefault(m, [header]).append(line)
     for cnpj, members in per.items():
         write_zip(os.path.join(out, "cia", cnpj, f"{kind}_cia_aberta_{year}.zip"),
                   {k: b"".join(v) for k, v in members.items()})
@@ -110,7 +110,7 @@ def main():
     for c, ys in anos.items():
         index.setdefault(c, {"nome": "", "tickers": []})["anos"] = f"{min(ys)}-{max(ys)}"
     meta = {"fonte": "CVM - Portal de Dados Abertos (dados.cvm.gov.br)", "atualizado": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
-            "anos": f"{y0}-{y1}", "demonstracoes": STMTS}
+            "anos": f"{y0}-{y1}", "demonstracoes": STMTS + ["composicao_capital"]}
     with open(os.path.join(a.out, "index.json"), "w", encoding="utf-8") as f:
         json.dump({"meta": meta, "companhias": dict(sorted(index.items()))}, f, ensure_ascii=False, indent=0)
     print(f"index.json: {len(index)} companhias")
