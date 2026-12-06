@@ -44,7 +44,7 @@ jobs:
       - name: SEC EDGAR (empresas fora da CVM)
         continue-on-error: true
         env:
-          SEC_CONTATO: ${{ vars.SEC_CONTATO }}
+          SEC_CONTATO: ${{ secrets.SEC_CONTATO || vars.SEC_CONTATO }}
         run: python3 tools/build_sec.py --out "$RUNNER_TEMP/dados" --cache "$RUNNER_TEMP/cache-sec"
 
       - name: Reaproveitar a última versão boa do que falhou (Macro/SEC)
