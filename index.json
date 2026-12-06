@@ -1,0 +1,6187 @@
+{
+"meta": {
+"fonte": "CVM - Portal de Dados Abertos (dados.cvm.gov.br)",
+"atualizado": "2026-12-06",
+"anos": "2016-2026",
+"demonstracoes": [
+"BPA",
+"BPP",
+"DRE",
+"DFC_MD",
+"DFC_MI",
+"DVA",
+"composicao_capital"
+]
+},
+"companhias": {
+"00000000000191": {
+"nome": "BCO BRASIL S.A.",
+"tickers": [
+"BBAS3"
+],
+"anos": "2016-2026"
+},
+"00000208000100": {
+"nome": "BRB BANCO DE BRASILIA S.A.",
+"tickers": [
+"BSLI3",
+"BSLI4"
+],
+"anos": "2016-2025"
+},
+"00001180000126": {
+"nome": "AXIA Energia S.A.",
+"tickers": [
+"AXIA3",
+"AXIA7",
+"ELET3",
+"ELET6",
+"ELET5"
+],
+"anos": "2016-2026"
+},
+"00070698000111": {
+"nome": "COMPANHIA ENERGÉTICA DE BRASÍLIA - CEB",
+"tickers": [
+"CEBR3",
+"CEBR6",
+"CEBR5"
+],
+"anos": "2016-2026"
+},
+"00080671000100": {
+"nome": "CARAMURU ALIMENTOS S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"00115890000187": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"00185475000108": {
+"nome": "PARCOM PARTICIPACOES S.A. - EM LIQUIDAÇÃO",
+"tickers": [
+"NÃO HÁ"
+]
+},
+"00192769000159": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"00194724000113": {
+"nome": "Auren Operações S.A.",
+"tickers": [
+"AESO3"
+],
+"anos": "2020-2026"
+},
+"00242184000104": {
+"nome": "ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A.",
+"tickers": [
+"ARML3"
+],
+"anos": "2019-2026"
+},
+"00249786000185": {
+"nome": "FORPART S.A. - EM LIQUIDAÇÃO",
+"tickers": [
+"NÃO HÁ"
+]
+},
+"00272185000193": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"00336701000104": {
+"nome": "TELEC BRASILEIRAS S.A. TELEBRAS",
+"tickers": [
+"TELB3",
+"TELB4"
+],
+"anos": "2016-2026"
+},
+"00350763000162": {
+"nome": "J&F S.A.",
+"tickers": [],
+"anos": "2025-2026"
+},
+"00354053000100": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"00357038000116": {
+"nome": "AXIA Energia Norte S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"00359742000108": {
+"nome": "FASA S.A. - EM RECUPERAÇÃO JUDICIAL",
+"tickers": [
+"FASA3",
+"FICT3"
+],
+"anos": "2016-2025"
+},
+"00383281000109": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"00389481000179": {
+"nome": "LM TRANSPORTES INTERESTADUAIS SERVIÇOS E COMÉRCIO S.A.",
+"tickers": [],
+"anos": "2018-2026"
+},
+"00416968000101": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2022"
+},
+"00514998000142": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"00545378000170": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"00592603000120": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"00622416000141": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"00644907000193": {
+"nome": "INVESTCO S.A.",
+"tickers": [
+"00"
+],
+"anos": "2016-2026"
+},
+"00743065000127": {
+"nome": "LITEL PARTICIPACOES S.A.",
+"tickers": [
+"LTEL3B"
+],
+"anos": "2016-2026"
+},
+"00776574000156": {
+"nome": "AMERICANAS S.A. - em Recuperação Judicial",
+"tickers": [
+"AMER3"
+],
+"anos": "2016-2026"
+},
+"00861626000192": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"00864214000106": {
+"nome": "ENERGISA S.A.",
+"tickers": [
+"ENGI3",
+"ENGI4",
+"ENGI11"
+],
+"anos": "2016-2026"
+},
+"00866577000180": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"00873894000124": {
+"nome": "Lets Rent a Car S/A",
+"tickers": [],
+"anos": "2023-2026"
+},
+"00897864000158": {
+"nome": "SANTA CATARINA PART INVEST SA",
+"tickers": [],
+"anos": "2016-2026"
+},
+"00924429000175": {
+"nome": "FERROVIA CENTRO-ATLANTICA S.A.",
+"tickers": [
+"VSPT3",
+"VSPT4"
+],
+"anos": "2016-2026"
+},
+"00938574000105": {
+"nome": "CONC RIO-TERESOPOLIS S.A.",
+"tickers": [
+"CRTE3"
+],
+"anos": "2016-2026"
+},
+"00974211000125": {
+"nome": "Linha Amarela S.A. - LAMSA",
+"tickers": [],
+"anos": "2018-2026"
+},
+"00979969000156": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"01027058000191": {
+"nome": "CIELO S.A. -  Instituição de Pagamento",
+"tickers": [],
+"anos": "2016-2026"
+},
+"01083200000118": {
+"nome": "NEOENERGIA S.A.",
+"tickers": [
+"NEOE3"
+],
+"anos": "2016-2026"
+},
+"01104937000170": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2025"
+},
+"01107327000120": {
+"nome": "BBM Logística S.A.",
+"tickers": [
+"BBML3"
+],
+"anos": "2017-2026"
+},
+"01258943000181": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"01258944000126": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"01258945000170": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"01287588000179": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2018"
+},
+"01319044000141": {
+"nome": "WTC AMAZONAS SUITE HOTEL S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"01417222000177": {
+"nome": "MRS LOGISTICA S.A.",
+"tickers": [
+"MRSA3",
+"MRSA5",
+"MRSA6"
+],
+"anos": "2016-2026"
+},
+"01468594000122": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2021"
+},
+"01543032000104": {
+"nome": "EQUATORIAL GOIÁS DISTRIBUIDORA DE ENERGIA S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"01545826000107": {
+"nome": "GAFISA S.A.",
+"tickers": [
+"GFSA3"
+],
+"anos": "2016-2026"
+},
+"01548981000179": {
+"nome": "INVESTIMENTOS BEMGE S.A.",
+"tickers": [
+"FIGE3",
+"FIGE4"
+],
+"anos": "2016-2026"
+},
+"01599101000193": {
+"nome": "SEQUOIA LOGÍSTICA E TRANSPORTES S.A.",
+"tickers": [
+"SEQL3"
+],
+"anos": "2019-2026"
+},
+"01608571000176": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"01616929000102": {
+"nome": "SANEAMENTO DE GOIAS SA",
+"tickers": [],
+"anos": "2016-2026"
+},
+"01637895000132": {
+"nome": "Votorantim Cimentos S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"01654604000114": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"01723086000143": {
+"nome": "VELLORE S.A.",
+"tickers": []
+},
+"01838723000127": {
+"nome": "BRF S.A.",
+"tickers": [
+"BRFS3"
+],
+"anos": "2016-2026"
+},
+"01851771000155": {
+"nome": "524 PARTICIPACOES S.A.",
+"tickers": [
+"QVQP3"
+],
+"anos": "2016-2026"
+},
+"01858774000110": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"01896779000138": {
+"nome": "CSU DIGITAL S.A.",
+"tickers": [
+"CSUD3"
+],
+"anos": "2016-2026"
+},
+"01917705000130": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"01917818000136": {
+"nome": "LIGHT ENERGIA S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"01938783000111": {
+"nome": "CIA PARTICIPACOES ALIANCA DA BAHIA",
+"tickers": [
+"PEAB3",
+"PEAB4"
+],
+"anos": "2016-2026"
+},
+"01957772000189": {
+"nome": "SUL 116 PARTICIPAÇÕES S.A. - Em liquidação",
+"tickers": [
+"OPTS3"
+],
+"anos": "2016-2026"
+},
+"01968293000168": {
+"nome": "Eletroriver S.A.",
+"tickers": [],
+"anos": "2021-2025"
+},
+"01971614000183": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"01989044000159": {
+"nome": "WTC RIO EMPREEND. E PARTICIPAÇÕES S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"02016439000138": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"02016440000162": {
+"nome": "RGE SUL DISTRIBUIDORA DE ENERGIA S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"02016507000169": {
+"nome": "AXIA Energia Sul S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"02031413000169": {
+"nome": "",
+"tickers": [],
+"anos": "2022-2024"
+},
+"02041460000193": {
+"nome": "V. Tal - Rede Neutra de Telecomunicações S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"02062747000108": {
+"nome": "SUDESTE S.A.",
+"tickers": [
+"OPSE3"
+],
+"anos": "2016-2026"
+},
+"02084220000176": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"02105040000123": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"02117801000167": {
+"nome": "BONAIRE PARTICIPACOES S.A. - EM LIQUIDAÇÃO",
+"tickers": [
+"BNPA3B"
+],
+"anos": "2016-2018"
+},
+"02149205000169": {
+"nome": "PORTO SEGURO S.A.",
+"tickers": [
+"PSSA3"
+],
+"anos": "2016-2026"
+},
+"02162616000194": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"02171304000147": {
+"nome": "FGR INCORPORAÇÕES S.A.",
+"tickers": [],
+"anos": "2025-2026"
+},
+"02193750000152": {
+"nome": "DEXXOS PARTICIPAÇÕES S.A.",
+"tickers": [
+"DEXP3",
+"DEXP4"
+],
+"anos": "2016-2026"
+},
+"02201787000185": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"02217319000107": {
+"nome": "YBYRÁ CAPITAL S.A.",
+"tickers": [
+"YBRA3",
+"YBRA4"
+],
+"anos": "2016-2025"
+},
+"02221531000130": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"02222736000130": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"02255187000108": {
+"nome": "Unifique Telecomunicações S.A.",
+"tickers": [
+"FIQE3"
+],
+"anos": "2020-2026"
+},
+"02258422000197": {
+"nome": "INEPAR EQUIPAMENTOS E MONTAGENS S/A - EM RECUPERACAO JUDICIA",
+"tickers": [],
+"anos": "2016-2026"
+},
+"02281836000137": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"02286479000108": {
+"nome": "Localiza Fleet S.A.",
+"tickers": [],
+"anos": "2018-2026"
+},
+"02291077000193": {
+"nome": "PRODUTORES ENERGET.DE MANSO S.A.- PROMAN",
+"tickers": [
+"PRMN3B"
+],
+"anos": "2016-2026"
+},
+"02302100000106": {
+"nome": "EDP SÃO PAULO DISTRIBUIÇÃO DE ENERGIA S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"02302101000142": {
+"nome": "EMAE - EMPRESA METROP. DE AGUAS E ENERGIA S.A.",
+"tickers": [
+"EMAE3",
+"EMAE4"
+],
+"anos": "2016-2026"
+},
+"02318346000168": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"02328280000197": {
+"nome": "ELEKTRO REDES S.A.",
+"tickers": [
+"EKTR3",
+"EKTR4"
+],
+"anos": "2016-2026"
+},
+"02338534000158": {
+"nome": "LONGDIS S.A.",
+"tickers": [
+"SPRT3B"
+],
+"anos": "2016-2026"
+},
+"02351144000118": {
+"nome": "TEGMA GESTAO LOGISTICA S.A.",
+"tickers": [
+"TGMA3"
+],
+"anos": "2016-2026"
+},
+"02351877000152": {
+"nome": "LWSA S/A",
+"tickers": [
+"LWSA3"
+],
+"anos": "2018-2026"
+},
+"02357251000153": {
+"nome": "LIFEMED INDUSTRIAL DE EQUIP. E ART. MEDICOS E HOSP. S.A",
+"tickers": [
+"LMED"
+],
+"anos": "2018-2026"
+},
+"02363917000186": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"02363918000120": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"02365069000144": {
+"nome": "PADTEC HOLDING S.A.",
+"tickers": [
+"PDTC3"
+],
+"anos": "2016-2026"
+},
+"02366097000186": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"02373517000151": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"02382073000110": {
+"nome": "PROLAGOS S/A - CONC.DE SERVICOS PÚBLICOS DE ÁGUA E ESGOTO",
+"tickers": [],
+"anos": "2016-2026"
+},
+"02387241000160": {
+"nome": "RUMO S.A.",
+"tickers": [
+"RAIL3"
+],
+"anos": "2016-2026"
+},
+"02397080000196": {
+"nome": "ITAPEBI GERACAO DE ENERGIA S.A.",
+"tickers": [],
+"anos": "2016-2025"
+},
+"02415408000150": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"02421421000111": {
+"nome": "TIM S.A.",
+"tickers": [
+"TIMS3"
+],
+"anos": "2018-2026"
+},
+"02429144000193": {
+"nome": "CPFL ENERGIA S.A.",
+"tickers": [
+"CPFE3"
+],
+"anos": "2016-2026"
+},
+"02451848000162": {
+"nome": "CONC SIST ANHANG-BANDEIRANT S.A. AUTOBAN",
+"tickers": [],
+"anos": "2016-2026"
+},
+"02465783000104": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"02474103000119": {
+"nome": "ENGIE BRASIL ENERGIA S.A.",
+"tickers": [
+"EGIE3"
+],
+"anos": "2016-2026"
+},
+"02476710000118": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"02502844000166": {
+"nome": "RUMO MALHA PAULISTA S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"02509186000134": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"02509491000126": {
+"nome": "CONC ECOVIAS IMIGRANTES S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"02535295000126": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"02536066000126": {
+"nome": "Vital Engenharia Ambiental S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"02541982000154": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"02555926000179": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"02558115000121": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"02558157000162": {
+"nome": "TELEFÔNICA BRASIL S.A",
+"tickers": [
+"VIVT3"
+],
+"anos": "2016-2026"
+},
+"02560878000107": {
+"nome": "HOSPITAL ANCHIETA S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"02591787000139": {
+"nome": "CAPITALPART PARTICIPACOES S.A.",
+"tickers": [
+"CPTP3B"
+],
+"anos": "2016-2026"
+},
+"02600854000134": {
+"nome": "Tim Brasil Serviços e Participações S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"02604860000160": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"02604997000114": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"02635522000195": {
+"nome": "Jalles Machado S.A.",
+"tickers": [
+"JALL3"
+],
+"anos": "2020-2026"
+},
+"02643896000152": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"02664042000152": {
+"nome": "TERMINAL GARAGEM MENEZES CORTES S.A.",
+"tickers": [
+"MNZC3"
+],
+"anos": "2016-2025"
+},
+"02679185000138": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"02682287000102": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"02724983000134": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2025"
+},
+"02736470000143": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"02762113000150": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"02762115000149": {
+"nome": "MASSA FALIDA DA MMX MINERACAO E METALICOS S.A.",
+"tickers": [
+"MMXM3"
+],
+"anos": "2016-2021"
+},
+"02762121000104": {
+"nome": "SANTOS BRASIL PARTICIPACOES S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"02762124000130": {
+"nome": "BETAPART PARTICIPACOES S.A.",
+"tickers": [
+"BETP3"
+],
+"anos": "2016-2026"
+},
+"02773542000122": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"02783423000150": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"02796775000140": {
+"nome": "GAMA PARTICIPACOES S.A.",
+"tickers": [
+"OPGM3"
+],
+"anos": "2016-2026"
+},
+"02800026000140": {
+"nome": "COGNA EDUCAÇÃO S.A.",
+"tickers": [
+"COGN3"
+],
+"anos": "2016-2026"
+},
+"02808481000191": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"02846056000197": {
+"nome": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+"tickers": [
+"MOTV3"
+],
+"anos": "2016-2026"
+},
+"02860694000162": {
+"nome": "T4F ENTRETENIMENTO S.A.",
+"tickers": [
+"SHOW3"
+],
+"anos": "2016-2026"
+},
+"02916265000160": {
+"nome": "JBS S.A.",
+"tickers": [
+"JBSS3"
+],
+"anos": "2016-2026"
+},
+"02919555000167": {
+"nome": "ARTERIS S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"02932074000191": {
+"nome": "HYPERA S.A.",
+"tickers": [
+"HYPE3"
+],
+"anos": "2016-2026"
+},
+"02950811000189": {
+"nome": "PDG REALTY S.A. EMPREEND E PARTICIPACOES",
+"tickers": [
+"PDGR3"
+],
+"anos": "2016-2026"
+},
+"02983428000127": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"02992449000109": {
+"nome": "PROMPT PARTICIPACOES S.A.",
+"tickers": [
+"PRPT3"
+],
+"anos": "2016-2026"
+},
+"02998301000181": {
+"nome": "RIO PARANAPANEMA ENERGIA S.A.",
+"tickers": [
+"GEPA3",
+"GEPA4"
+],
+"anos": "2016-2026"
+},
+"02998611000104": {
+"nome": "ISA ENERGIA BRASIL",
+"tickers": [
+"ISAE3",
+"ISAE4"
+],
+"anos": "2016-2026"
+},
+"03014553000191": {
+"nome": "TPI - TRIUNFO PARTICIP. E INVEST. S.A.",
+"tickers": [
+"TPIS3"
+],
+"anos": "2016-2026"
+},
+"03025305000146": {
+"nome": "RODOVIAS DAS COLINAS S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"03207703000183": {
+"nome": "CONCESSIONARIA DE RODOVIAS DO INTERIOR PAULISTA S/A",
+"tickers": [],
+"anos": "2016-2026"
+},
+"03220438000173": {
+"nome": "EQUATORIAL S.A.",
+"tickers": [
+"EQTL3"
+],
+"anos": "2016-2026"
+},
+"03279285000130": {
+"nome": "Orizon Meio Ambiente S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"03303999000136": {
+"nome": "DTCOM - DIRECT TO COMPANY S.A.",
+"tickers": [
+"DTCY3",
+"DTCY"
+],
+"anos": "2016-2026"
+},
+"03342704000130": {
+"nome": "PETRORECÔNCAVO S.A.",
+"tickers": [
+"RECV3"
+],
+"anos": "2020-2026"
+},
+"03378521000175": {
+"nome": "LIGHT S.A.",
+"tickers": [
+"LIGT3"
+],
+"anos": "2016-2026"
+},
+"03467321000199": {
+"nome": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+"tickers": [
+"ENMT3",
+"ENMT4"
+],
+"anos": "2016-2026"
+},
+"03494776000101": {
+"nome": "AMMO VAREJO S.A.",
+"tickers": [],
+"anos": "2020-2024"
+},
+"03538833000107": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"03559006000191": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"03601314000138": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"03758318000124": {
+"nome": "INVESTIMENTOS E PARTICIP. EM INFRA S.A. - INVEPAR",
+"tickers": [
+"IVPR3",
+"IVPR4"
+],
+"anos": "2016-2026"
+},
+"03767538000114": {
+"nome": "BRAZILIAN SECURITIES CIA SECURITIZACAO",
+"tickers": [],
+"anos": "2016-2025"
+},
+"03795050000109": {
+"nome": "TERMOPERNAMBUCO S.A.",
+"tickers": [],
+"anos": "2016-2025"
+},
+"03802115000198": {
+"nome": "CLEAR SALE S.A.",
+"tickers": [
+"CLSA3"
+],
+"anos": "2020-2025"
+},
+"03818379000130": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2024"
+},
+"03820456000196": {
+"nome": "BSB Energética S.A.",
+"tickers": [],
+"anos": "2021-2025"
+},
+"03847461000192": {
+"nome": "BRADESPAR S.A.",
+"tickers": [
+"BRAP3",
+"BRAP4"
+],
+"anos": "2016-2026"
+},
+"03853896000140": {
+"nome": "MARFRIG GLOBAL FOODS S.A.",
+"tickers": [
+"ADR"
+],
+"anos": "2016-2026"
+},
+"03870455000580": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"03953509000147": {
+"nome": "CPFL GERACAO DE ENERGIA S.A.",
+"tickers": [],
+"anos": "2016-2025"
+},
+"03983431000103": {
+"nome": "EDP - ENERGIAS DO BRASIL S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"04030182000102": {
+"nome": "CABINDA PARTICIPACOES S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"04031213000131": {
+"nome": "CACONDE PARTICIPACOES S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"04031960000170": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"04032433000180": {
+"nome": "CONTAX PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL",
+"tickers": [
+"CTAX3",
+"ATMP3"
+],
+"anos": "2016-2026"
+},
+"04034792000176": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"04038763000182": {
+"nome": "CAIANDA PARTICIPACOES S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"04065053000141": {
+"nome": "BRZ Empreendimentos e Construções S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"04065791000199": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"04069709000102": {
+"nome": "Bionexo S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"04089570000150": {
+"nome": "ÁGUAS GUARIROBA S.A",
+"tickers": [],
+"anos": "2016-2026"
+},
+"04128563000110": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"04149454000180": {
+"nome": "ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A.",
+"tickers": [
+"ECOR3"
+],
+"anos": "2016-2026"
+},
+"04172213000151": {
+"nome": "CIA PIRATININGA DE FORCA E LUZ",
+"tickers": [],
+"anos": "2016-2026"
+},
+"04200649000107": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"04212396000191": {
+"nome": "Voke S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"04233319000118": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"04368865000166": {
+"nome": "Ligga Telecomunicações S.A.",
+"tickers": [],
+"anos": "2021-2025"
+},
+"04368898000106": {
+"nome": "Copel Distribuição S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"04370082000117": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"04370282000170": {
+"nome": "COPEL GERAÇÃO E TRANSMISSÃO S.A.",
+"tickers": [],
+"anos": "2018-2026"
+},
+"04370450000127": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"04423567000121": {
+"nome": "ENEVA S.A",
+"tickers": [
+"ENEV3"
+],
+"anos": "2016-2026"
+},
+"04437534000130": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"04601397000128": {
+"nome": "BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A.",
+"tickers": [
+"BRST3"
+],
+"anos": "2023-2026"
+},
+"04626426000106": {
+"nome": "",
+"tickers": [],
+"anos": "2024-2026"
+},
+"04634250000134": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"04739720000124": {
+"nome": "USINA TERMELÉTRICA PAMPA SUL S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"04752991000110": {
+"nome": "BIOMM S.A.",
+"tickers": [
+"BIOM3"
+],
+"anos": "2016-2026"
+},
+"04781143000139": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"04821041000108": {
+"nome": "METALFRIO SOLUTIONS S.A.",
+"tickers": [
+"FRIO3"
+],
+"anos": "2016-2026"
+},
+"04895728000180": {
+"nome": "EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A.",
+"tickers": [
+"CELP3",
+"CELP7",
+"CELP5",
+"CELP6"
+],
+"anos": "2016-2026"
+},
+"04902979000144": {
+"nome": "BCO AMAZONIA S.A.",
+"tickers": [
+"BAZA3"
+],
+"anos": "2016-2026"
+},
+"04912242000102": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"04913711000108": {
+"nome": "BCO ESTADO DO PARA S.A.",
+"tickers": [
+"BPAR3"
+],
+"anos": "2016-2026"
+},
+"04972092000122": {
+"nome": "GRUPO FARTURA DE HORTIFRUT S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"04986188000140": {
+"nome": "AGROINDUSTRIAL VERA CRUZ S.A.",
+"tickers": [
+"PNC"
+]
+},
+"04986320000113": {
+"nome": "SER EDUCACIONAL S.A.",
+"tickers": [
+"SEER3"
+],
+"anos": "2016-2026"
+},
+"04992714000184": {
+"nome": "Nova Transportadora do Sudeste S.A. - NTS",
+"tickers": [],
+"anos": "2017-2026"
+},
+"05197443000138": {
+"nome": "HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A.",
+"tickers": [
+"HAPV3"
+],
+"anos": "2017-2026"
+},
+"05303439000107": {
+"nome": "Unigel Participações S.A.",
+"tickers": [],
+"anos": "2020-2025"
+},
+"05336882000184": {
+"nome": "CACHOEIRA PAULISTA TRANSMISSORA ENERGIA S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"05341549000163": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"05347060000107": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2024"
+},
+"05495546000184": {
+"nome": "Litela Participações S.A. - Em Liquidação",
+"tickers": [
+"LTLA"
+],
+"anos": "2018-2020"
+},
+"05707616000110": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"05711813000103": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"05721735000128": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"05730375000120": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"05799312000120": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"05878397000132": {
+"nome": "ALLOS S.A.",
+"tickers": [
+"ALOS3"
+],
+"anos": "2016-2026"
+},
+"05889284000132": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"05917486000140": {
+"nome": "LIVETECH DA BAHIA INDÚSTRIA E COMÉRCIO S.A.",
+"tickers": [
+"N/A"
+],
+"anos": "2020-2026"
+},
+"05918309000189": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"06016348000153": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2025"
+},
+"06047087000139": {
+"nome": "Rede D'Or São Luiz S.A.",
+"tickers": [
+"RDOR3"
+],
+"anos": "2018-2026"
+},
+"06057223000171": {
+"nome": "SENDAS DISTRIBUIDORA S.A.",
+"tickers": [
+"ASAI3"
+],
+"anos": "2019-2026"
+},
+"06082980000103": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"06137677000152": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"06164253000187": {
+"nome": "GOL LINHAS AEREAS INTELIGENTES S.A.",
+"tickers": [
+"GOLL80",
+"GOLL54"
+],
+"anos": "2016-2025"
+},
+"06267630000103": {
+"nome": "Companhia Brasileira de Educação e Sistema de Ensino S.A.",
+"tickers": [],
+"anos": "2025-2026"
+},
+"06272793000184": {
+"nome": "EQUATORIAL MARANHÃO DISTRIBUIDORA DE ENERGIA S.A.",
+"tickers": [
+"EQMA3B",
+"EQMA5B",
+"EQMA6B"
+],
+"anos": "2016-2026"
+},
+"06347409000165": {
+"nome": "SBF Comércio de Produtos Esportivos S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"06626253000151": {
+"nome": "EMPREENDIMENTOS PAGUE MENOS S.A.",
+"tickers": [
+"PGMN3"
+],
+"anos": "2016-2026"
+},
+"06948969000175": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"06977745000191": {
+"nome": "BR MALLS PARTICIPACOES S.A.",
+"tickers": [
+"BRML3"
+],
+"anos": "2016-2026"
+},
+"06977751000149": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"06981176000158": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"06981180000116": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"06981381000113": {
+"nome": "CTC - CENTRO DE TECNOLOGIA CANAVIEIRA S.A.",
+"tickers": [
+"CTCA3"
+],
+"anos": "2016-2026"
+},
+"07021459000110": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"07040108000157": {
+"nome": "CAGECE - CIA DE AGUA E ESGOTO DO CEARA",
+"tickers": [],
+"anos": "2016-2026"
+},
+"07043628000113": {
+"nome": "CLARO TELECOM PARTICIPAÇÕES S.A.",
+"tickers": [
+"NÃO"
+],
+"anos": "2016-2026"
+},
+"07047251000170": {
+"nome": "CIA ENERGETICA DO CEARA - COELCE",
+"tickers": [
+"COCE3",
+"COCE5",
+"COCE6"
+],
+"anos": "2016-2026"
+},
+"07088416000152": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"07119838000148": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"07206816000115": {
+"nome": "M.DIAS BRANCO S.A. IND COM DE ALIMENTOS",
+"tickers": [
+"MDIA3"
+],
+"anos": "2016-2026"
+},
+"07237373000120": {
+"nome": "BCO NORDESTE DO BRASIL S.A.",
+"tickers": [
+"BNBR3"
+],
+"anos": "2016-2026"
+},
+"07253321000147": {
+"nome": "CARBOMIL SA MINER. E INDUSTRIA",
+"tickers": [],
+"anos": "2016-2026"
+},
+"07275159000168": {
+"nome": "PETROLEO LUB DO NORDESTE SA",
+"tickers": [],
+"anos": "2016-2026"
+},
+"07282377000120": {
+"nome": "ENERGISA SUL-SUDESTE - DISTRIBUIDORA DE ENERGIA S/A",
+"tickers": [],
+"anos": "2018-2026"
+},
+"07334600000135": {
+"nome": "MARINA DE IRACEMA PARK SA",
+"tickers": [],
+"anos": "2016-2026"
+},
+"07401436000131": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"07415333000120": {
+"nome": "SIMPAR S.A.",
+"tickers": [
+"SIMH3"
+],
+"anos": "2019-2026"
+},
+"07437016000105": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"07526557000100": {
+"nome": "AMBEV S.A.",
+"tickers": [
+"ABEV3"
+],
+"anos": "2016-2026"
+},
+"07587384000130": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"07594978000178": {
+"nome": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+"tickers": [
+"SMFT3"
+],
+"anos": "2016-2026"
+},
+"07620094000140": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"07628528000159": {
+"nome": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+"tickers": [
+"AGRO3"
+],
+"anos": "2016-2026"
+},
+"07636657000199": {
+"nome": "Aço Verde do Brasil S.A",
+"tickers": [],
+"anos": "2020-2026"
+},
+"07659538000151": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"07682638000107": {
+"nome": "Concessionária da Linha 4 do Metrô de São Paulo S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"07689002000189": {
+"nome": "EMBRAER S.A.",
+"tickers": [
+"EMBJ3"
+],
+"anos": "2016-2026"
+},
+"07700557000184": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"07704246000193": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2024"
+},
+"07710591000130": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"07714104000107": {
+"nome": "Giga Mais Fibra Telecomunicações S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"07718269000157": {
+"nome": "SPRINGS GLOBAL PARTICIPACOES S.A.",
+"tickers": [
+"SGPS3"
+],
+"anos": "2016-2024"
+},
+"07802794000156": {
+"nome": "ESSENTIA PCHS S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"07816890000153": {
+"nome": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
+"tickers": [
+"MULT3"
+],
+"anos": "2016-2026"
+},
+"07820907000146": {
+"nome": "FICA EMPREENDIMENTOS IMOBILIÁRIOS S.A.",
+"tickers": [
+"CRDE3",
+"FIEI3"
+],
+"anos": "2016-2026"
+},
+"07823262000103": {
+"nome": "Foz do Rio Claro Energia S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"07857093000114": {
+"nome": "AURA MINERALS INC.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"07857850000150": {
+"nome": "GP INVESTMENTS, LTD.",
+"tickers": [],
+"anos": "2016-2025"
+},
+"07859510000168": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2023"
+},
+"07859971000130": {
+"nome": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
+"tickers": [
+"TAEE3",
+"TAEE4",
+"TAEE11"
+],
+"anos": "2016-2026"
+},
+"07882930000165": {
+"nome": "Mitre Realty Empreendimentos e Participações S.A.",
+"tickers": [
+"MTRE3"
+],
+"anos": "2018-2026"
+},
+"07950674000104": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"07957093000196": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"07976147000160": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2024"
+},
+"08065557000112": {
+"nome": "TECNISA S.A.",
+"tickers": [
+"TCSA3"
+],
+"anos": "2016-2026"
+},
+"08070508000178": {
+"nome": "RAIZEN ENERGIA S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"08078847000109": {
+"nome": "LPS BRASIL - CONSULTORIA DE IMOVEIS S.A.",
+"tickers": [
+"LPSB3"
+],
+"anos": "2016-2026"
+},
+"08100057000174": {
+"nome": "Tecnogera-Locação e Transformação de Energia S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"08159965000133": {
+"nome": "IGUA SANEAMENTO S.A.",
+"tickers": [
+"023175"
+],
+"anos": "2016-2026"
+},
+"08170849000115": {
+"nome": "DESKTOP S.A.",
+"tickers": [
+"DESK3"
+],
+"anos": "2020-2026"
+},
+"08213823000107": {
+"nome": "AURA ALMAS MINERAÇÃO S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"08262121000113": {
+"nome": "",
+"tickers": [],
+"anos": "2022-2026"
+},
+"08294224000165": {
+"nome": "JHSF PARTICIPACOES S.A.",
+"tickers": [
+"JHSF3"
+],
+"anos": "2016-2026"
+},
+"08312229000173": {
+"nome": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+"tickers": [
+"EZTC3"
+],
+"anos": "2016-2026"
+},
+"08322396000103": {
+"nome": "CERRADINHO BIOENERGIA S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"08324196000181": {
+"nome": "CIA ENERGETICA DO RIO GDE NORTE - COSERN",
+"tickers": [],
+"anos": "2016-2026"
+},
+"08343492000120": {
+"nome": "MRV ENGENHARIA E PARTICIPACOES S.A.",
+"tickers": [
+"MRVE3"
+],
+"anos": "2016-2026"
+},
+"08364948000138": {
+"nome": "ALUPAR INVESTIMENTO S/A",
+"tickers": [
+"ALUP11"
+],
+"anos": "2016-2026"
+},
+"08397078000101": {
+"nome": "GSH CORP Participações S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"08402943000152": {
+"nome": "GUARARAPES CONFECCOES S.A.",
+"tickers": [
+"RIAA3",
+"GUAR3"
+],
+"anos": "2016-2026"
+},
+"08424178000171": {
+"nome": "TECBLU TECELAGEM BLUMENAU S.A.",
+"tickers": [
+"11215"
+],
+"anos": "2016-2026"
+},
+"08439659000150": {
+"nome": "CPFL ENERGIAS RENOVÁVEIS S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"08467115000100": {
+"nome": "CIA ESTADUAL DE DISTRIB ENER ELET-CEEE-D",
+"tickers": [
+"CEED3",
+"CEED4"
+],
+"anos": "2016-2026"
+},
+"08493364000162": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"08534605000174": {
+"nome": "RENOVA ENERGIA S.A.",
+"tickers": [
+"RNEW3",
+"RNEW4",
+"RNEW11"
+],
+"anos": "2016-2026"
+},
+"08560444000193": {
+"nome": "CIA CELG DE PARTICIPACOES - CELGPAR",
+"tickers": [
+"GPAR3"
+],
+"anos": "2016-2026"
+},
+"08574411000100": {
+"nome": "PRÁTICA PRODUTOS S.A.",
+"tickers": [
+"PTCA3"
+],
+"anos": "2017-2026"
+},
+"08613550000198": {
+"nome": "Nexpe Participações S.A",
+"tickers": [
+"NEXP3"
+],
+"anos": "2016-2026"
+},
+"08653753000108": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"08684547000165": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"08741499000108": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"08764621000153": {
+"nome": "GENERAL SHOPPING E OUTLETS DO BRASIL BRASIL S.A.",
+"tickers": [
+"GSHP3"
+],
+"anos": "2016-2026"
+},
+"08769451000108": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"08773135000100": {
+"nome": "2W Ecobank S.A. - Em Recuperação Judicial",
+"tickers": [],
+"anos": "2019-2025"
+},
+"08773191000136": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"08795211000170": {
+"nome": "MAESTRO LOCADORA DE VEICULOS S.A.",
+"tickers": [
+"MSRO3"
+],
+"anos": "2016-2026"
+},
+"08797760000183": {
+"nome": "Cury Construtora e Incorporadora S.A.",
+"tickers": [
+"CURY3"
+],
+"anos": "2019-2026"
+},
+"08801621000186": {
+"nome": "SYN PROP & TECH S.A.",
+"tickers": [
+"SYNE3"
+],
+"anos": "2016-2026"
+},
+"08807432000110": {
+"nome": "YDUQS PARTICIPACOES S.A.",
+"tickers": [
+"YDUQ3"
+],
+"anos": "2016-2026"
+},
+"08810422000134": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2023"
+},
+"08811643000127": {
+"nome": "TRISUL S.A.",
+"tickers": [
+"TRIS3"
+],
+"anos": "2016-2026"
+},
+"08822767000108": {
+"nome": "CONCESSIONÁRIA DA RODOVIA MG-050 S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"08827501000158": {
+"nome": "AEGEA SANEAMENTO E PARTICIPAÇÕES S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"08845676000198": {
+"nome": "Corpóreos - Serviços Terapêuticos S.A.",
+"tickers": [],
+"anos": "2024-2026"
+},
+"08873873000110": {
+"nome": "ECORODOVIAS CONCESSÕES E SERVIÇOS S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"08884213000135": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"08887330000152": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"08902291000115": {
+"nome": "CSN MINERAÇÃO S.A.",
+"tickers": [
+"25585"
+],
+"anos": "2019-2026"
+},
+"08903116000142": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"08926302000105": {
+"nome": "PRIO Forte S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"08935054000150": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2025"
+},
+"08937002000113": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2025"
+},
+"09041168000110": {
+"nome": "LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES",
+"tickers": [
+"LOGG3"
+],
+"anos": "2016-2026"
+},
+"09042817000105": {
+"nome": "BEMOBI MOBILE TECH S.A.",
+"tickers": [
+"BMOB3"
+],
+"anos": "2019-2026"
+},
+"09053134000145": {
+"nome": "Elfa Medicamentos S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"09054385000144": {
+"nome": "INBRANDS S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"09074183000164": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"09083175000184": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2021"
+},
+"09095183000140": {
+"nome": "ENERGISA PARAÍBA - DISTRIBUIDORA DE ENERGIA S/A",
+"tickers": [],
+"anos": "2016-2026"
+},
+"09112685000132": {
+"nome": "OSX BRASIL S.A. - Em Recuperação Judicial",
+"tickers": [
+"OSXB3"
+],
+"anos": "2016-2026"
+},
+"09114805000130": {
+"nome": "Oceanpact Serviços Maritimos S.A.",
+"tickers": [
+"OPCT3"
+],
+"anos": "2019-2026"
+},
+"09116278000101": {
+"nome": "CONPEL CIA NORDESTINA PAPEL - Em Recuperação Judicial",
+"tickers": [
+"468-5"
+],
+"anos": "2016-2025"
+},
+"09146451000106": {
+"nome": "KALLAS INCORPORAÇÕES E CONSTRUÇÕES S.A.",
+"tickers": [
+"KLAS3"
+],
+"anos": "2020-2026"
+},
+"09149503000106": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"09229201000130": {
+"nome": "GPS PARTICIPAÇÕES E EMPREENDIMENTOS S.A.",
+"tickers": [
+"GGPS3"
+],
+"anos": "2020-2026"
+},
+"09257877000137": {
+"nome": "FERROVIA NORTE SUL S/A",
+"tickers": [],
+"anos": "2016-2026"
+},
+"09267996000170": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2024"
+},
+"09288252000132": {
+"nome": "ANIMA HOLDING S.A.",
+"tickers": [
+"ANIM3"
+],
+"anos": "2016-2026"
+},
+"09295063000197": {
+"nome": "TECHNOS S.A.",
+"tickers": [
+"TECN3"
+],
+"anos": "2016-2026"
+},
+"09304427000158": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2025"
+},
+"09305994000129": {
+"nome": "AZUL S.A.",
+"tickers": [
+"AZUL3",
+"AZUL4"
+],
+"anos": "2016-2026"
+},
+"09313969000197": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"09324949000111": {
+"nome": "AUTOPISTA FLUMINENSE SA",
+"tickers": [],
+"anos": "2016-2026"
+},
+"09325109000173": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"09326342000170": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"09336431000106": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"09346601000125": {
+"nome": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+"tickers": [
+"B3SA3"
+],
+"anos": "2016-2026"
+},
+"09347516000181": {
+"nome": "ELETROMIDIA S.A.",
+"tickers": [
+"ELMD3"
+],
+"anos": "2019-2025"
+},
+"09358105000191": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"09359927000197": {
+"nome": "ASA BRANCA HOLDING S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"09391823000160": {
+"nome": "AXIA Energia UHE Santo Antônio S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"09414761000164": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2025"
+},
+"09439783000189": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"09462140000156": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"09478309000166": {
+"nome": "Brasil BioFuels S.A.",
+"tickers": [],
+"anos": "2023-2025"
+},
+"09527023000123": {
+"nome": "ENVIRONMENTAL ESG PARTICIPAÇÕES S.A.-EM RECUPERAÇÃO JUDICIAL",
+"tickers": [],
+"anos": "2020-2025"
+},
+"09538973000153": {
+"nome": "PDG COMPANHIA SECURITIZADORA",
+"tickers": [],
+"anos": "2016-2026"
+},
+"09584854000137": {
+"nome": "MANAUS TRANSMISSORA DE ENERGIA S.A",
+"tickers": [],
+"anos": "2020-2026"
+},
+"09601322000160": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"09611768000176": {
+"nome": "INC EMPREENDIMENTOS IMOBILIÁRIOS S.A.",
+"tickers": [
+"INNC3"
+],
+"anos": "2016-2026"
+},
+"09625321000156": {
+"nome": "Norte Brasil Transmissora de Energia S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"09813204000116": {
+"nome": "W2W E-COMMERCE DE VINHOS S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"10139870000108": {
+"nome": "NEOGRID PARTICIPAÇÕES S.A.",
+"tickers": [
+"NGRD3"
+],
+"anos": "2019-2026"
+},
+"10158356000101": {
+"nome": "CPX Distribuidora S.A.",
+"tickers": [],
+"anos": "2024-2026"
+},
+"10215988000160": {
+"nome": "Companhia de Locação das Américas",
+"tickers": [
+"LCAM3"
+],
+"anos": "2016-2025"
+},
+"10234027000100": {
+"nome": "LINHAS DE MACAPÁ TRANSMISSORA DE ENERGIA S/A",
+"tickers": [],
+"anos": "2016-2026"
+},
+"10240186000100": {
+"nome": "LINHAS DE XINGU TRANSMISSORA DE ENERGIA S/A",
+"tickers": [],
+"anos": "2016-2026"
+},
+"10285590000108": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2024"
+},
+"10319900000150": {
+"nome": "REGENERA RIO S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"10324624000118": {
+"nome": "CONCESSÃO METROVIÁRIA DO RIO DE JANEIRO S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"10338320000100": {
+"nome": "AFLUENTE TRANSMISSÃO DE ENERGIA ELÉTRICA S/A",
+"tickers": [
+"AFLT3"
+],
+"anos": "2016-2026"
+},
+"10345009000198": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"10440482000154": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2022"
+},
+"10452416000102": {
+"nome": "Reag Capital Holding S.A.",
+"tickers": [],
+"anos": "2021-2024"
+},
+"10464223000163": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2022"
+},
+"10488244000119": {
+"nome": "INFRASEC SECURITIZADORA S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"10502676000137": {
+"nome": "TERMELÉTRICA PERNAMBUCO III S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"10531501000158": {
+"nome": "CONC AUTO RAPOSO TAVARES S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"10571175000102": {
+"nome": "URBA DESENVOLVIMENTO URBANO S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"10603674000134": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"10608405000160": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"10629105000168": {
+"nome": "PRIO S.A.",
+"tickers": [
+"PRIO3"
+],
+"anos": "2016-2026"
+},
+"10635691000153": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"10647979000148": {
+"nome": "CONC ROTA DAS BANDEIRAS S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"10664513000150": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2018"
+},
+"10670314000155": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2025"
+},
+"10678505000163": {
+"nome": "CONC RODOVIAS DO TIETÊ S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"10739356000103": {
+"nome": "BRBI BR Partners S.A",
+"tickers": [
+"BRBI11"
+],
+"anos": "2020-2026"
+},
+"10747021000129": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"10753164000143": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"10760260000119": {
+"nome": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+"tickers": [
+"CVCB3"
+],
+"anos": "2016-2026"
+},
+"10807374000177": {
+"nome": "BOA SAFRA SEMENTES S.A.",
+"tickers": [
+"SOJA3"
+],
+"anos": "2019-2026"
+},
+"10835932000108": {
+"nome": "CIA ENERGETICA DE PERNAMBUCO - CELPE",
+"tickers": [],
+"anos": "2016-2026"
+},
+"10841050000155": {
+"nome": "CONC ROD AYRTON SENNA E CARV PINTO S.A.-ECOPISTAS",
+"tickers": [],
+"anos": "2016-2026"
+},
+"10851805000100": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"11094546000175": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"11102250000159": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"11181400000167": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"11193684000101": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"11257352000143": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"11274829000107": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"11284204000118": {
+"nome": "YOU INC INCORPORADORA E PARTICIPAÇÕES S.A",
+"tickers": [],
+"anos": "2016-2026"
+},
+"11395624000171": {
+"nome": "MASSA FALIDA DA BRASIL PHARMA S.A.",
+"tickers": [
+"BPHA3"
+],
+"anos": "2016-2019"
+},
+"11421994000136": {
+"nome": "Orizon Valorização de Resíduos S.A.",
+"tickers": [
+"ORVR3"
+],
+"anos": "2019-2026"
+},
+"11423623000193": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"11566501000156": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"11669021000110": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"11716471000117": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"11721921000160": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2025"
+},
+"11725176000127": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2023"
+},
+"11992680000193": {
+"nome": "QUALICORP CONSULTORIA E CORRETORA DE SEGUROS S.A.",
+"tickers": [
+"QUAL3"
+],
+"anos": "2016-2026"
+},
+"12049631000184": {
+"nome": "MOURA DUBEUX ENGENHARIA S/A",
+"tickers": [
+"MDNE3"
+],
+"anos": "2016-2026"
+},
+"12078880000106": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"12091809000155": {
+"nome": "Brava Energia S.A.",
+"tickers": [
+"BRAV3"
+],
+"anos": "2019-2026"
+},
+"12104241000402": {
+"nome": "ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A.",
+"tickers": [
+"ONCO3"
+],
+"anos": "2020-2026"
+},
+"12108897000150": {
+"nome": "D1000 VAREJO FARMA PARTICIPAÇÕES S.A.",
+"tickers": [
+"DMVF3"
+],
+"anos": "2019-2026"
+},
+"12130744000100": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"12139922000163": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"12181987000177": {
+"nome": "Melnick Desenvolvimento Imobiliário S.A.",
+"tickers": [
+"MELK3"
+],
+"anos": "2019-2026"
+},
+"12261588000116": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"12300288000107": {
+"nome": "NORTE ENERGIA S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"12320349000190": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"12420164000157": {
+"nome": "CM Hospitalar S.A",
+"tickers": [
+"VVEO3"
+],
+"anos": "2020-2026"
+},
+"12489315000123": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"12528708000107": {
+"nome": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+"tickers": [
+"AERI3"
+],
+"anos": "2019-2026"
+},
+"12592831000189": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2026"
+},
+"12610165000164": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"12610764000188": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"12648266000124": {
+"nome": "AMBIPAR PARTICIP. E EMPREEND. S.A. - EM RECUPERAÇÃO JUDICIAL",
+"tickers": [
+"AMBP3"
+],
+"anos": "2019-2025"
+},
+"12648327000153": {
+"nome": "HIDROVIAS DO BRASIL S.A.",
+"tickers": [
+"HBSA3"
+],
+"anos": "2016-2026"
+},
+"12827269000125": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2019"
+},
+"12919786000124": {
+"nome": "TCP TERMINAL DE CONTEINERES DE PARANAGUA SA",
+"tickers": [],
+"anos": "2016-2025"
+},
+"12979898000170": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"13009717000146": {
+"nome": "BCO ESTADO DE SERGIPE S.A. - BANESE",
+"tickers": [
+"BGIP3",
+"BGIP4"
+],
+"anos": "2016-2026"
+},
+"13017462000163": {
+"nome": "ENERGISA SERGIPE - DISTRIBUIDORA DE ENERGIA S/A",
+"tickers": [],
+"anos": "2016-2026"
+},
+"13217485000111": {
+"nome": "Grupo SBF S.A.",
+"tickers": [
+"SBFG3"
+],
+"anos": "2018-2026"
+},
+"13270520000166": {
+"nome": "Kora Saúde Participações S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"13324184000197": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"13349677000181": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"13407573000186": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"13444994000187": {
+"nome": "MLOG S.A.",
+"tickers": [
+"000000"
+],
+"anos": "2016-2026"
+},
+"13457942000145": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2022"
+},
+"13483537000100": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"13522948000159": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2024"
+},
+"13574594000196": {
+"nome": "ZAMP SA",
+"tickers": [
+"ZAMP3"
+],
+"anos": "2016-2026"
+},
+"13584310000142": {
+"nome": "SUGOI S.A.",
+"tickers": [],
+"anos": "2016-2024"
+},
+"13783221000478": {
+"nome": "MADERO INDÚSTRIA E COMÉRCIO S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"13788120000147": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"13878847000115": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"14110585000107": {
+"nome": "MÉLIUZ S.A.",
+"tickers": [
+"CASH3"
+],
+"anos": "2019-2026"
+},
+"14127813000151": {
+"nome": "Arandu Investimentos S.A.",
+"tickers": [
+"ARND3"
+],
+"anos": "2020-2026"
+},
+"14191427000129": {
+"nome": "GranBio Investimentos S.A.",
+"tickers": [],
+"anos": "2019-2025"
+},
+"14200586000142": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"14200618000100": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"14200699000148": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"14206371000139": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"14212464000176": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"14292540000109": {
+"nome": "Brazil Tower, Cessão de Infra-Estruturas S.A",
+"tickers": [],
+"anos": "2023-2026"
+},
+"14308514000113": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"14333683000103": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"14388334000199": {
+"nome": "PARANA BCO S.A.",
+"tickers": [
+"PRBC4"
+],
+"anos": "2016-2026"
+},
+"14776142000150": {
+"nome": "WESTWING COMÉRCIO VAREJISTA S.A.",
+"tickers": [
+"WEST3"
+],
+"anos": "2019-2026"
+},
+"14785152000151": {
+"nome": "HBR Realty Empreendimentos Imobiliários S.A.",
+"tickers": [
+"HBRE3"
+],
+"anos": "2019-2026"
+},
+"14796754000104": {
+"nome": "",
+"tickers": [],
+"anos": "2023-2024"
+},
+"14807945000124": {
+"nome": "SANSUY S.A. INDUSTRIA DE PLASTICOS",
+"tickers": [
+"SNSY3",
+"SNSY5",
+"SNSY6"
+],
+"anos": "2016-2026"
+},
+"14876090000193": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"14882295000181": {
+"nome": "CBO HOLDING S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"14962356000110": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"14998371000119": {
+"nome": "J. MACEDO S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"15011696000129": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"15073274000188": {
+"nome": "PPLA PARTICIPATIONS LTD.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"15090690000194": {
+"nome": "CONCESSIONARIA ECOVIAS DO ARAGUAIA S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"15101405000193": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"15114494000102": {
+"nome": "Corredor Logística e Infraestrutura S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"15115504000124": {
+"nome": "TRONOX PIGMENTOS DO BRASIL S.A.",
+"tickers": [
+"CRPG3",
+"CRPG6",
+"CRPG5"
+],
+"anos": "2016-2026"
+},
+"15124464000187": {
+"nome": "",
+"tickers": [],
+"anos": "2022-2022"
+},
+"15126626000116": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"15139629000194": {
+"nome": "CIA ELETRICIDADE EST. DA BAHIA - COELBA",
+"tickers": [
+"CEEB3",
+"CEEB5",
+"CEEB6"
+],
+"anos": "2016-2026"
+},
+"15141799000103": {
+"nome": "CIA FERRO LIGAS DA BAHIA - FERBASA",
+"tickers": [
+"FESA3",
+"FESA4"
+],
+"anos": "2016-2026"
+},
+"15144017000190": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"15151269000146": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2018"
+},
+"15229110000105": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"15377572000161": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"15385166000140": {
+"nome": "Equipav Saneamento S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"15413826000150": {
+"nome": "ENERGISA MATO GROSSO DO SUL - DIST DE ENERGIA S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"15440708000130": {
+"nome": "Concessionária ViaRio S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"15484093000144": {
+"nome": "ECO101 CONCESSIONÁRIA DE RODOVIAS S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"15494541000190": {
+"nome": "SALUS INFRAESTRUTURA PORTUARIA SA",
+"tickers": [],
+"anos": "2016-2025"
+},
+"15527906000136": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"15578569000106": {
+"nome": "CONC DO AEROPORTO INTERNACIONAL DE GUARULHOS S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"15675715000111": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2022"
+},
+"15688041000190": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"15912764000120": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"15914972000169": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"16233389000155": {
+"nome": "CVLB Brasil S.A em Recuperação Judical",
+"tickers": [],
+"anos": "2019-2026"
+},
+"16234171000115": {
+"nome": "METANOR SA METANOL DO NE",
+"tickers": [
+"NÃO"
+],
+"anos": "2016-2026"
+},
+"16404287000155": {
+"nome": "SUZANO S.A.",
+"tickers": [
+"SUZB3"
+],
+"anos": "2016-2026"
+},
+"16590234000176": {
+"nome": "AZZAS 2154 S.A.",
+"tickers": [
+"AZZA3"
+],
+"anos": "2016-2026"
+},
+"16614075000100": {
+"nome": "DIRECIONAL ENGENHARIA S.A.",
+"tickers": [
+"DIRR3"
+],
+"anos": "2016-2026"
+},
+"16670085000155": {
+"nome": "Localiza Rent a Car S.A.",
+"tickers": [
+"RENT3",
+"RENT4"
+],
+"anos": "2016-2026"
+},
+"16676520000159": {
+"nome": "HOSPITAL MATER DEI S.A.",
+"tickers": [
+"MATD3"
+],
+"anos": "2020-2026"
+},
+"16811931000100": {
+"nome": "ALPHAVILLE S.A.",
+"tickers": [
+"AVLL3"
+],
+"anos": "2019-2026"
+},
+"16838421000126": {
+"nome": "XP Investimentos S.A.",
+"tickers": [],
+"anos": "2021-2025"
+},
+"16922038000151": {
+"nome": "ENJOEI S.A.",
+"tickers": [
+"ENJU3"
+],
+"anos": "2019-2026"
+},
+"17155730000164": {
+"nome": "CIA ENERGETICA DE MINAS GERAIS - CEMIG",
+"tickers": [
+"CMIG3",
+"CMIG4"
+],
+"anos": "2016-2026"
+},
+"17157777000167": {
+"nome": "",
+"tickers": [],
+"anos": "2024-2025"
+},
+"17159005000164": {
+"nome": "FIACAO E TECELAGEM SAO JOSE SA EM RECUPERACAO JUDICIAL",
+"tickers": [
+"SJOS"
+],
+"anos": "2016-2026"
+},
+"17159229000176": {
+"nome": "LABORATÓRIO TEUTO BRASILEIRO S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"17161241000115": {
+"nome": "MINASMAQUINAS S.A.",
+"tickers": [
+"MMAQ3",
+"MMAQ4"
+],
+"anos": "2016-2026"
+},
+"17162082000173": {
+"nome": "MENDES JUNIOR ENGENHARIA S.A.",
+"tickers": [
+"MEND3",
+"MEND6",
+"MEND5"
+],
+"anos": "2016-2026"
+},
+"17162280000137": {
+"nome": "",
+"tickers": [],
+"anos": "2022-2023"
+},
+"17167396000169": {
+"nome": "ALFA HOLDINGS S.A.",
+"tickers": [
+"RPAD3",
+"RPAD6",
+"RPAD5"
+],
+"anos": "2016-2026"
+},
+"17167412000113": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"17184037000110": {
+"nome": "BCO MERCANTIL DO BRASIL S.A.",
+"tickers": [
+"BMEB3",
+"BMEB4"
+],
+"anos": "2016-2026"
+},
+"17193806000146": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"17234244000131": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"17245234000100": {
+"nome": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
+"tickers": [
+"CEDO3",
+"CEDO4"
+],
+"anos": "2016-2026"
+},
+"17281106000103": {
+"nome": "CIA SANEAMENTO DE MINAS GERAIS-COPASA MG",
+"tickers": [
+"CSMG3"
+],
+"anos": "2016-2026"
+},
+"17314329000120": {
+"nome": "INTERNATIONAL MEAL COMPANY ALIMENTACAO S.A.",
+"tickers": [
+"MEAL3"
+],
+"anos": "2016-2026"
+},
+"17344597000194": {
+"nome": "BB SEGURIDADE PARTICIPAÇÕES S.A.",
+"tickers": [
+"BBSE3"
+],
+"anos": "2016-2026"
+},
+"17346997000139": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"17359233000188": {
+"nome": "TECIDOS E ARMARINHOS MIGUEL BARTOLOMEU S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"17568683000180": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"17745307000114": {
+"nome": "Plamev Administradora de Benefícios de Atenção à Saúde de An",
+"tickers": [
+"PLMVA"
+]
+},
+"17765891000170": {
+"nome": "Grupo Salta Educação S.A.",
+"tickers": [
+"SALT3",
+"SALT4"
+],
+"anos": "2024-2026"
+},
+"17943792000130": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2023"
+},
+"18080368000172": {
+"nome": "OZN Health SPE S.A.",
+"tickers": [],
+"anos": "2024-2026"
+},
+"18174270000184": {
+"nome": "Dotz S.A.",
+"tickers": [
+"DOTZ3"
+],
+"anos": "2019-2026"
+},
+"18328118000109": {
+"nome": "Pet Center Comércio e Participações S.A.",
+"tickers": [
+"PETZ3"
+],
+"anos": "2019-2026"
+},
+"18483666000103": {
+"nome": "Humberg Agribrasil Comércio e Exportação de Grãos S.A.",
+"tickers": [
+"GRAO3"
+],
+"anos": "2020-2025"
+},
+"18494485000182": {
+"nome": "PORTO SUDESTE V.M. S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"18572225000188": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"18593815000197": {
+"nome": "PRINER SERVIÇOS INDUSTRIAIS S.A.",
+"tickers": [
+"PRNR3"
+],
+"anos": "2016-2026"
+},
+"18903785000178": {
+"nome": "HOLDING DO ARAGUAIA S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"19014221000147": {
+"nome": "China Three Gorges Brasil Energia S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"19133012000112": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"19208022000170": {
+"nome": "ECO050 CONCESSIONÁRIA DE RODOVIAS S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"19276528000116": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2023"
+},
+"19296342000129": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"19378769000176": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"19403252000190": {
+"nome": "EMCCAMP RESIDENCIAL S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"19521322000104": {
+"nome": "CONCESSIONÁRIA ROTA DO OESTE S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"19526748000150": {
+"nome": "COMPANHIA INDUSTRIAL CATAGUASES",
+"tickers": [
+"CATA3"
+],
+"anos": "2016-2026"
+},
+"19527586000175": {
+"nome": "COMPANHIA ENERGÉTICA SINOP S/A",
+"tickers": [],
+"anos": "2016-2026"
+},
+"19527639000158": {
+"nome": "ENERGISA MINAS RIO - DISTRIBUIDORA DE ENERGIA S/A",
+"tickers": [],
+"anos": "2016-2026"
+},
+"19642306000170": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"19688956000156": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"19726048000100": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"19796586000170": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2024"
+},
+"19851496000135": {
+"nome": "LOGOS COMPANHIA SECURITIZADORA S/A",
+"tickers": [],
+"anos": "2016-2022"
+},
+"19853511000184": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2021"
+},
+"20247322000147": {
+"nome": "ALLIED TECNOLOGIA S.A.",
+"tickers": [
+"ALLD3"
+],
+"anos": "2019-2026"
+},
+"20258278000170": {
+"nome": "OUROFINO S.A.",
+"tickers": [
+"OFSA3"
+],
+"anos": "2016-2026"
+},
+"20445827000116": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"20451953000183": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"20512706000140": {
+"nome": "VITRU EDUCAÇÃO S.A.",
+"tickers": [
+"VTRU3"
+],
+"anos": "2021-2026"
+},
+"20514555000169": {
+"nome": "Argo VI Transmissão de Energia S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"20514590000188": {
+"nome": "Argo V Transmissão de Energia S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"20553221000102": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2021"
+},
+"20646442000117": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"20961867000110": {
+"nome": "Brasil Terrenos Holding S.A.",
+"tickers": [],
+"anos": "2025-2026"
+},
+"21110778000123": {
+"nome": "OLIVEIRA TRUST S.A.",
+"tickers": [],
+"anos": "2020-2025"
+},
+"21240146000184": {
+"nome": "Agrogalaxy Participações S.A. - Em Recuperação Judicial",
+"tickers": [
+"AGXY3"
+],
+"anos": "2019-2025"
+},
+"21254073000180": {
+"nome": "Companhia Itaunense Energia e Participações",
+"tickers": [
+"0"
+],
+"anos": "2016-2026"
+},
+"21255567000189": {
+"nome": "CIA TECIDOS SANTANENSE em Recuperação Judicial",
+"tickers": [
+"CTSA3",
+"CTSA4"
+],
+"anos": "2016-2024"
+},
+"21262638000170": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"21314559000166": {
+"nome": "MOVIDA PARTICIPACOES SA",
+"tickers": [
+"MOVI3",
+"MOVI11"
+],
+"anos": "2016-2026"
+},
+"21331849000118": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2022"
+},
+"21389501000181": {
+"nome": "Compass Gás e Energia S.A.",
+"tickers": [
+"PASS3",
+"PASS5",
+"PASS6"
+],
+"anos": "2019-2026"
+},
+"21414457000112": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"21526148000134": {
+"nome": "MAIS MU COMÉRCIO DE ALIMENTOS E BEBIDAS S.A.",
+"tickers": [
+"MUUU4"
+]
+},
+"21610416000100": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"21728083000100": {
+"nome": "Transmissora José Maria de Macedo de Eletricidade S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"21728500000114": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"21748188000120": {
+"nome": "TERP GLBL BRASIL I PARTICIPAÇÕES S.A.",
+"tickers": [],
+"anos": "2024-2026"
+},
+"21903297000175": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"21948105000147": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"21976484000189": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2022"
+},
+"21976510000179": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"21987030000103": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"21987041000193": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"21987053000118": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"21987068000186": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"22131736000131": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"22163297000149": {
+"nome": "CONCESSIONÁRIA PONTE RIO-NITERÓI S.A. - ECOPONTE",
+"tickers": [],
+"anos": "2016-2026"
+},
+"22261473000185": {
+"nome": "COMPANHIA DE GÁS DE MINAS GERAIS - GASMIG",
+"tickers": [],
+"anos": "2018-2026"
+},
+"22266175000188": {
+"nome": "FERTILIZANTES HERINGER S.A.",
+"tickers": [
+"FHER3"
+],
+"anos": "2016-2026"
+},
+"22495265000140": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"22543331000100": {
+"nome": "CAIXA SEGURIDADE PARTICIPAÇÕES S.A.",
+"tickers": [
+"CXSE3"
+],
+"anos": "2016-2026"
+},
+"22677520000176": {
+"nome": "CIA TECIDOS NORTE DE MINAS COTEMINAS",
+"tickers": [
+"CTNM3",
+"CTNM4"
+],
+"anos": "2016-2024"
+},
+"22770366000182": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"22902694000195": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2022"
+},
+"22983283000171": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"23041875000137": {
+"nome": "Almacenes Éxito S.A.",
+"tickers": [],
+"anos": "2021-2025"
+},
+"23043212000151": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"23096269000119": {
+"nome": "Rio Parana Energia S.A.",
+"tickers": [],
+"anos": "2018-2026"
+},
+"23236821000127": {
+"nome": "PATRIMAR ENGENHARIA S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"23373000000132": {
+"nome": "VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A.",
+"tickers": [
+"VAMO3"
+],
+"anos": "2018-2026"
+},
+"23438929000100": {
+"nome": "Alares Internet Participações S/A",
+"tickers": [],
+"anos": "2019-2026"
+},
+"23864409000151": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2022"
+},
+"23994857000170": {
+"nome": "Atom Educação e Editora S.A.",
+"tickers": [
+"ATED3"
+],
+"anos": "2024-2026"
+},
+"24170211000130": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2018"
+},
+"24230275000180": {
+"nome": "Plano & Plano Desenvolvimento Imobiliário S.A.",
+"tickers": [
+"PLPL3"
+],
+"anos": "2020-2026"
+},
+"24241659000106": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"24396489000120": {
+"nome": "BRK AMBIENTAL PARTICIPAÇÕES S.A.",
+"tickers": [],
+"anos": "2018-2026"
+},
+"24410913000144": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2023"
+},
+"24624490000165": {
+"nome": "ARGO TRANSMISSÃO DE ENERGIA S/A",
+"tickers": [],
+"anos": "2016-2026"
+},
+"24624551000194": {
+"nome": "ARGO ENERGIA EMPREENDIMENTOS E PARTICIPAÇÕES S/A",
+"tickers": [],
+"anos": "2016-2026"
+},
+"24717074000101": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"24744012000199": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"24921465000143": {
+"nome": "BLUEFIT ACADEMIAS DE GINÁSTICA E PARTICIPAÇÕES S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"24955657000170": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"24962466000136": {
+"nome": "RUMO MALHA NORTE S.A.",
+"tickers": [
+"FRRN3B",
+"FRRN5B"
+],
+"anos": "2016-2026"
+},
+"24990777000109": {
+"nome": "GRUPO MATEUS S.A.",
+"tickers": [
+"GMAT3"
+],
+"anos": "2019-2026"
+},
+"25005683000109": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"25089509000183": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"25249439000183": {
+"nome": "Hospital Care Caledonia S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"25329319000196": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"25369840000157": {
+"nome": "COMERC ENERGIA S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"26072786000146": {
+"nome": "Qestra Tecnologia Administração e Participações S.A.",
+"tickers": [],
+"anos": "2021-2025"
+},
+"26173550000104": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"26345998000150": {
+"nome": "ECONOMATICA S.A.",
+"tickers": [
+"ECOM3",
+"TRAD3"
+],
+"anos": "2021-2026"
+},
+"26386169000115": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"26462693000128": {
+"nome": "Lavvi Empreendimentos Imobiliários S.A.",
+"tickers": [
+"LAVV3"
+],
+"anos": "2019-2026"
+},
+"26609050000164": {
+"nome": "Travessia Securitizadora S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"26643756000142": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2018"
+},
+"26659061000159": {
+"nome": "MPM Corpóreos S.A.",
+"tickers": [
+"ESPA3"
+],
+"anos": "2019-2026"
+},
+"26664057000189": {
+"nome": "ENTREVIAS CONCESSIONÁRIA DE RODOVIAS S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"26735020000102": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2021"
+},
+"26845702000160": {
+"nome": "Belém Transmissora de Energia S.A",
+"tickers": [],
+"anos": "2017-2026"
+},
+"26982634000180": {
+"nome": "Turbi Compartilhamento de Veículos S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"27092587000162": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2018"
+},
+"27093558000115": {
+"nome": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+"tickers": [
+"MILS3"
+],
+"anos": "2016-2026"
+},
+"27137879000174": {
+"nome": "CIA SEC DE CRÉDITOS FINANCEIROS CARTÕES CONSIGNADOS I",
+"tickers": [],
+"anos": "2017-2026"
+},
+"27157474000106": {
+"nome": "ÁGUAS DE TERESINA SANEAMENTO SPE S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"27743642000137": {
+"nome": "Construtora Metrocasa S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"27902165000296": {
+"nome": "Highline Brasil II Infraestrutura de Telecomunicações S.A.",
+"tickers": [],
+"anos": "2024-2026"
+},
+"27956690000103": {
+"nome": "AUZZA SECURITIZADORA S. A.",
+"tickers": [],
+"anos": "2017-2025"
+},
+"27967244000102": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2026"
+},
+"28019100000189": {
+"nome": "VIAPAULISTA S.A.",
+"tickers": [],
+"anos": "2017-2026"
+},
+"28127603000178": {
+"nome": "BANESTES S.A. - BCO EST ESPIRITO SANTO",
+"tickers": [
+"BEES3",
+"BEES4"
+],
+"anos": "2016-2026"
+},
+"28152650000171": {
+"nome": "EDP ESPIRITO SANTO DISTRIBUIÇÃO DE ENERGIA S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"28195667000106": {
+"nome": "BCO ABC BRASIL S.A.",
+"tickers": [
+"ABCB4"
+],
+"anos": "2016-2026"
+},
+"28201130000101": {
+"nome": "Energisa Transmissão de Energia S/A",
+"tickers": [],
+"anos": "2017-2026"
+},
+"28367479000118": {
+"nome": "Quantum Participações S.A",
+"tickers": [],
+"anos": "2024-2026"
+},
+"28442718000157": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2022"
+},
+"28594234000123": {
+"nome": "Auren Energia S.A.",
+"tickers": [
+"AURE3"
+],
+"anos": "2021-2026"
+},
+"28925264000175": {
+"nome": "COMPANHIA ENERGÉTICA JAGUARA",
+"tickers": [],
+"anos": "2017-2026"
+},
+"28942127000149": {
+"nome": "COMPANHIA ENERGÉTICA MIRANDA",
+"tickers": [],
+"anos": "2017-2026"
+},
+"29088092000195": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2022"
+},
+"29780061000109": {
+"nome": "SAO CARLOS EMPREEND E PARTICIPACOES S.A.",
+"tickers": [
+"SCAR3"
+],
+"anos": "2016-2026"
+},
+"29845329000135": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2020"
+},
+"29884545000190": {
+"nome": "EcoRioMinas Concessionária de Rodovias S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"29894663000189": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2022"
+},
+"29950060000157": {
+"nome": "NORTEC QUÍMICA S.A.",
+"tickers": [
+"NRTQ3"
+],
+"anos": "2016-2025"
+},
+"29978814000187": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"29980141000108": {
+"nome": "Oceânica Engenharia e Consultoria S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"30213493000109": {
+"nome": "TEGRA INCORPORADORA S.A.",
+"tickers": [
+"TEGA"
+],
+"anos": "2020-2026"
+},
+"30219233000140": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2022"
+},
+"30306294000145": {
+"nome": "BCO BTG PACTUAL S.A.",
+"tickers": [
+"000000"
+],
+"anos": "2016-2026"
+},
+"30311067000108": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2019"
+},
+"30418658000189": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2022"
+},
+"30540991000166": {
+"nome": "HAGA S.A. INDUSTRIA E COMERCIO",
+"tickers": [
+"2"
+],
+"anos": "2016-2026"
+},
+"30545324000176": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2022"
+},
+"30702767000123": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2020"
+},
+"30723886000162": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2023"
+},
+"30788149000148": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2023"
+},
+"31001230000107": {
+"nome": "CELEO REDES TRANSMISSÃO DE ENERGIA S.A.",
+"tickers": [],
+"anos": "2018-2026"
+},
+"31468139000198": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2026"
+},
+"31553627000101": {
+"nome": "GRUPO TOKY S.A. - EM RECUPERAÇÃO JUDICIAL",
+"tickers": [
+"TOKY3",
+"TOKY12"
+],
+"anos": "2019-2026"
+},
+"31594055000109": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2020"
+},
+"31701408000114": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2022"
+},
+"31748174000160": {
+"nome": "Vero S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"31895683000116": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"31907982000123": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2022"
+},
+"31910308000106": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2019"
+},
+"32021201000161": {
+"nome": "ORIGEM ENERGIA S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"32161500000100": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2026"
+},
+"32372085000125": {
+"nome": "",
+"tickers": [],
+"anos": "2018-2022"
+},
+"32431519000110": {
+"nome": "HÉLIO VALGAS SOLAR PARTICIPAÇÕES S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"32681371000172": {
+"nome": "VIX LOGÍSTICA S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"32770457000171": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2022"
+},
+"32785497000197": {
+"nome": "Natura &Co Holding S.A.",
+"tickers": [
+"NTCO3"
+],
+"anos": "2019-2025"
+},
+"32803503000191": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2021"
+},
+"33000167000101": {
+"nome": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+"tickers": [
+"PETR3",
+"PETR4"
+],
+"anos": "2016-2026"
+},
+"33014556000196": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"33035536000100": {
+"nome": "JOAO FORTES ENGENHARIA S.A. - Em Recuperação Judicial",
+"tickers": [
+"JFEN3"
+],
+"anos": "2016-2026"
+},
+"33039223000111": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"33040601000187": {
+"nome": "Mercantil Financeira S.A. - Soc. Crédito, Financ e Investime",
+"tickers": [
+"MERC3",
+"MERC4"
+],
+"anos": "2016-2025"
+},
+"33041260065290": {
+"nome": "Grupo Casas Bahia S.A. - Em Recuperação Judicial",
+"tickers": [
+"BHIA3"
+],
+"anos": "2016-2026"
+},
+"33042730000104": {
+"nome": "CIA SIDERURGICA NACIONAL",
+"tickers": [
+"4030"
+],
+"anos": "2016-2026"
+},
+"33050071000158": {
+"nome": "AMPLA ENERGIA E SERVICOS S.A.",
+"tickers": [
+"CBEE3"
+],
+"anos": "2016-2026"
+},
+"33050196000188": {
+"nome": "CIA PAULISTA DE FORCA E LUZ",
+"tickers": [],
+"anos": "2016-2026"
+},
+"33066408000115": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"33102476000192": {
+"nome": "MONTEIRO ARANHA S.A.",
+"tickers": [
+"MOAR3"
+],
+"anos": "2016-2025"
+},
+"33111246000190": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"33113309000147": {
+"nome": "VALID SOLUÇÕES S.A.",
+"tickers": [
+"VLID3"
+],
+"anos": "2016-2026"
+},
+"33130691000105": {
+"nome": "Wilson Sons S.A.",
+"tickers": [
+"PORT3"
+],
+"anos": "2020-2025"
+},
+"33200049000147": {
+"nome": "HOTEIS OTHON S.A. - EM RECUPERAÇÃO JUDICIAL",
+"tickers": [
+"HOOT4"
+],
+"anos": "2016-2026"
+},
+"33228024000151": {
+"nome": "WLM PART. E COMÉRCIO DE MÁQUINAS E VEÍCULOS S.A.",
+"tickers": [
+"WLMM3",
+"WLMM4"
+],
+"anos": "2016-2026"
+},
+"33256439000139": {
+"nome": "ULTRAPAR PARTICIPACOES S.A.",
+"tickers": [
+"UGPA3"
+],
+"anos": "2016-2026"
+},
+"33352394000104": {
+"nome": "CIA ESTADUAL DE ÁGUAS E ESGOTOS - CEDAE",
+"tickers": [],
+"anos": "2016-2026"
+},
+"33376989000191": {
+"nome": "IRB - BRASIL RESSEGUROS S.A.",
+"tickers": [
+"IRBR3"
+],
+"anos": "2016-2026"
+},
+"33386210000119": {
+"nome": "SONDOTECNICA ENGENHARIA SOLOS S.A.",
+"tickers": [
+"SOND3",
+"SOND6",
+"SOND5"
+],
+"anos": "2016-2026"
+},
+"33412081000196": {
+"nome": "REFINARIA DE PETROLEOS MANGUINHOS S.A.",
+"tickers": [
+"RPMG3"
+],
+"anos": "2016-2025"
+},
+"33453598000123": {
+"nome": "RAÍZEN S.A.",
+"tickers": [
+"RAIZ4"
+],
+"anos": "2020-2026"
+},
+"33467572000134": {
+"nome": "TEKNO S.A. - INDUSTRIA E COMERCIO",
+"tickers": [
+"TKNO3",
+"TKNO4"
+],
+"anos": "2016-2025"
+},
+"33541368000116": {
+"nome": "AXIA Energia Nordeste S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"33572408000197": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2026"
+},
+"33592510000154": {
+"nome": "VALE S.A.",
+"tickers": [
+"VALE3"
+],
+"anos": "2016-2026"
+},
+"33611500000119": {
+"nome": "GERDAU S.A.",
+"tickers": [
+"GGBR3",
+"GGBR4"
+],
+"anos": "2016-2026"
+},
+"33679797000154": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2022"
+},
+"33839910000111": {
+"nome": "Vivara Participações S.A.",
+"tickers": [
+"VIVA3"
+],
+"anos": "2019-2026"
+},
+"33937681000178": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"33938119000169": {
+"nome": "CIA DISTRIB DE GAS DO RIO DE JANEIRO-CEG",
+"tickers": [
+"CEGR3"
+],
+"anos": "2016-2026"
+},
+"33958695000178": {
+"nome": "UNIPAR CARBOCLORO S.A.",
+"tickers": [
+"UNIP3",
+"UNIP6",
+"UNIP5"
+],
+"anos": "2016-2026"
+},
+"34169557000172": {
+"nome": "BCO MERCANTIL DE INVESTIMENTOS S.A.",
+"tickers": [
+"BMIN3",
+"BMIN4"
+],
+"anos": "2016-2026"
+},
+"34265561000134": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"34274233000102": {
+"nome": "VIBRA ENERGIA S/A",
+"tickers": [
+"VBBR3"
+],
+"anos": "2016-2026"
+},
+"34469625000119": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2022"
+},
+"34591574000101": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2020"
+},
+"35082277000195": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2023"
+},
+"35502310000199": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2021"
+},
+"35522178000187": {
+"nome": "CIA SECURITIZADORA DE CRED. FIN. CARTÕES CONSIGNADOS II",
+"tickers": [],
+"anos": "2019-2026"
+},
+"35522281000127": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2022"
+},
+"35593905000105": {
+"nome": "CONCESSIONÁRIA ECOVIAS DO CERRADO S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"35654688000108": {
+"nome": "Automob Participações S.A.",
+"tickers": [
+"AMOB3"
+],
+"anos": "2023-2026"
+},
+"35727157000106": {
+"nome": "EZ INC Incorporações S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"35764708000101": {
+"nome": "Brasil Tecnologia e Participações S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"35791391000194": {
+"nome": "QUALITY SOFTWARE S.A.",
+"tickers": [
+"QUSW3"
+],
+"anos": "2016-2026"
+},
+"35822503000127": {
+"nome": "Inspirali Educação S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"35980592000130": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2026"
+},
+"36146575000164": {
+"nome": "Eixo SP Concessionária de Rodovias S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"36243187000100": {
+"nome": "",
+"tickers": [],
+"anos": "2019-2022"
+},
+"36542025000164": {
+"nome": "BRQ SOLUCOES EM INFORMATICA S.A.",
+"tickers": [
+"BRQB"
+],
+"anos": "2016-2026"
+},
+"36729398000149": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2022"
+},
+"36763716000198": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2026"
+},
+"37368315000104": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2022"
+},
+"37592100000164": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2022"
+},
+"37663076000107": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2026"
+},
+"37702340000174": {
+"nome": "Austravias S.A.",
+"tickers": [
+"N/A"
+],
+"anos": "2021-2026"
+},
+"38042694000100": {
+"nome": "TRAVESSIA SECURITIZADORA DE CRÉDITOS FINANCEIROS S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"38126888000186": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2023"
+},
+"38199406000118": {
+"nome": "RIO ALTO ENERGIAS RENOVÁVEIS S.A.",
+"tickers": [
+"RIOS3"
+],
+"anos": "2020-2026"
+},
+"38286323000166": {
+"nome": "Assuruá 4 e 5 Holding Energia S.A.",
+"tickers": [],
+"anos": "2024-2026"
+},
+"38307135000177": {
+"nome": "G2D Investments, Ltd.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"38456921000136": {
+"nome": "INFRACOMMERCE CXAAS S.A.",
+"tickers": [
+"IFCM3",
+"IFCM11"
+],
+"anos": "2020-2026"
+},
+"38482780000126": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2025"
+},
+"38543489000110": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2023"
+},
+"39115514000128": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"39346861035038": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2024"
+},
+"39393829000137": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2021"
+},
+"39580673000101": {
+"nome": "BRK Ambiental - Região Metropolitana de Maceió S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"39881421000104": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2026"
+},
+"40159947000164": {
+"nome": "HMOBI Participações S.A.",
+"tickers": [
+"HMOB3"
+],
+"anos": "2020-2026"
+},
+"40180943000168": {
+"nome": "",
+"tickers": [],
+"anos": "2022-2024"
+},
+"40263170000183": {
+"nome": "Solvi Essencis Ambiental S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"40337136000106": {
+"nome": "Terra Santa Propriedades Agrícolas S.A.",
+"tickers": [
+"LAND3"
+],
+"anos": "2021-2026"
+},
+"40446476000175": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2022"
+},
+"40480481000102": {
+"nome": "Rio Alto STL Holding I S.A.",
+"tickers": [],
+"anos": "2021-2025"
+},
+"40593395000106": {
+"nome": "IFIN PARTICIPAÇÕES S.A.",
+"tickers": [],
+"anos": "2020-2025"
+},
+"40760921000177": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2022"
+},
+"40885785000141": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2022"
+},
+"40997635000120": {
+"nome": "TRV XLIII SECURITIZADORA DE CREDITOS MERCANTIS S.A.",
+"tickers": [],
+"anos": "2021-2025"
+},
+"41052420000107": {
+"nome": "Solar Bebidas S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"41096674000119": {
+"nome": "CANTU STORE S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"41335131000107": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2025"
+},
+"41508382000146": {
+"nome": "RODOVIAS DO BRASIL HOLDING S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"41534746000162": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2022"
+},
+"41570356000148": {
+"nome": "VRENTAL LOCAÇÃO DE MÁQUINAS E EQUIPAMENTOS S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"41811375000119": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2022"
+},
+"41886692000102": {
+"nome": "Concessionaria Rota de Santa Maria S.A",
+"tickers": [],
+"anos": "2021-2026"
+},
+"42150391000170": {
+"nome": "BRASKEM S.A.",
+"tickers": [
+"BRKM3",
+"BRKM6",
+"BRKM5"
+],
+"anos": "2016-2026"
+},
+"42233757000175": {
+"nome": "ALVAREZ & MARSAL INVESTIMENTOS I S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"42276907000128": {
+"nome": "VLI Multimodal S.A",
+"tickers": [],
+"anos": "2025-2026"
+},
+"42278291000124": {
+"nome": "LOG-IN LOGISTICA INTERMODAL S.A.",
+"tickers": [
+"LOGN3"
+],
+"anos": "2016-2026"
+},
+"42278473000103": {
+"nome": "WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A.",
+"tickers": [
+"WIZC3"
+],
+"anos": "2016-2026"
+},
+"42292007000174": {
+"nome": "RIO+ SANEAMENTO BL 3 S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"42310775000103": {
+"nome": "Águas do Rio 1 SPE S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"42331462000131": {
+"nome": "EMBPAR PARTICIPAÇÕES S/A",
+"tickers": [
+"1545-8"
+],
+"anos": "2016-2026"
+},
+"42353180000135": {
+"nome": "IGUÁ RIO DE JANEIRO S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"42500384000151": {
+"nome": "SERENA ENERGIA S.A.",
+"tickers": [
+"SRNA3"
+],
+"anos": "2021-2026"
+},
+"42603513000137": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2022"
+},
+"42644220000106": {
+"nome": "ÁGUAS DO RIO 4 SPE S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"42737954000121": {
+"nome": "Inter & Co, Inc.",
+"tickers": [
+"INBR32"
+],
+"anos": "2021-2026"
+},
+"42771949000135": {
+"nome": "ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A.",
+"tickers": [
+"AALR3"
+],
+"anos": "2016-2026"
+},
+"42937550000181": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2022"
+},
+"42938083000104": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2022"
+},
+"42945876000150": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2022"
+},
+"43185362000107": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"43283811000150": {
+"nome": "Kalunga S.A",
+"tickers": [],
+"anos": "2019-2026"
+},
+"43335774000186": {
+"nome": "Travessia Securitizadora de Créditos Mercantis VI S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"43470988000165": {
+"nome": "EVEN CONSTRUTORA E INCORPORADORA S.A.",
+"tickers": [
+"EVEN3"
+],
+"anos": "2016-2026"
+},
+"43513237000189": {
+"nome": "",
+"tickers": [],
+"anos": "2022-2024"
+},
+"43514079000181": {
+"nome": "CLI Sul S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"43776517000180": {
+"nome": "CIA SANEAMENTO BASICO EST SAO PAULO",
+"tickers": [
+"SBSP3"
+],
+"anos": "2016-2026"
+},
+"43948405000169": {
+"nome": "LUPO S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"44067725000172": {
+"nome": "Via Brasil BR 163 Concessionária de Rodovias S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"44319688000142": {
+"nome": "Concessionária do Sistema Rodoviário Rio-São Paulo S.A",
+"tickers": [],
+"anos": "2022-2026"
+},
+"44841035000129": {
+"nome": "",
+"tickers": [],
+"anos": "2022-2022"
+},
+"44854238000150": {
+"nome": "Parsan S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"45242914000105": {
+"nome": "C&A Modas S.A.",
+"tickers": [
+"CEAB3"
+],
+"anos": "2018-2026"
+},
+"45365558000109": {
+"nome": "VITTIA S.A.",
+"tickers": [
+"VITT3"
+],
+"anos": "2019-2026"
+},
+"45453214000151": {
+"nome": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A.",
+"tickers": [
+"PFRM3"
+],
+"anos": "2016-2026"
+},
+"45456117000112": {
+"nome": "Águas do Sertão S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"45736131000170": {
+"nome": "Unidas Locadora S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"45987245000192": {
+"nome": "BIOMA EDUCAÇÃO S.A.",
+"tickers": [
+"BIED3"
+],
+"anos": "2016-2026"
+},
+"46014635000149": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"46119855000137": {
+"nome": "SOCIEDADE ABASTECIMENTO DE ÁGUA E SANEAMENTO S.A - SANASA",
+"tickers": [],
+"anos": "2016-2026"
+},
+"46568486000160": {
+"nome": "MANTIQUEIRA HOLDING S.A.",
+"tickers": [],
+"anos": "2024-2026"
+},
+"46573272000181": {
+"nome": "Porto Saúde Participações S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"47155252000153": {
+"nome": "",
+"tickers": [],
+"anos": "2024-2026"
+},
+"47193149000106": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"47508411000156": {
+"nome": "CIA BRASILEIRA DE DISTRIBUICAO",
+"tickers": [
+"PCAR3"
+],
+"anos": "2016-2026"
+},
+"47509120000182": {
+"nome": "BRADESCO LEASING S.A. ARREND MERCANTIL",
+"tickers": [],
+"anos": "2016-2026"
+},
+"47586663000101": {
+"nome": "",
+"tickers": [],
+"anos": "2022-2026"
+},
+"47815827000117": {
+"nome": "",
+"tickers": [],
+"anos": "2024-2026"
+},
+"47960950000121": {
+"nome": "MAGAZINE LUIZA S.A.",
+"tickers": [
+"MGLU3"
+],
+"anos": "2016-2026"
+},
+"48127008000140": {
+"nome": "EPR Sul de Minas S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"48127012000108": {
+"nome": "EPR Triângulo S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"48344725000719": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2021"
+},
+"48710127000120": {
+"nome": "SPE Novo Norte Aeroportos S.A",
+"tickers": [],
+"anos": "2023-2026"
+},
+"48851242000115": {
+"nome": "CONCESSIONARIA DAS RODOVIAS DO LESTE MS S/A",
+"tickers": [],
+"anos": "2023-2026"
+},
+"49115815000105": {
+"nome": "JBS N.V.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"49263189000102": {
+"nome": "HELBOR EMPREENDIMENTOS S.A.",
+"tickers": [
+"HBOR3"
+],
+"anos": "2016-2026"
+},
+"49314049000108": {
+"nome": "Concessionária de Rodovias Noroeste Paulista S.A",
+"tickers": [],
+"anos": "2023-2026"
+},
+"49669856000143": {
+"nome": "VESTE S.A. ESTILO",
+"tickers": [
+"VSTE3"
+],
+"anos": "2016-2026"
+},
+"49703913000163": {
+"nome": "Platão Capital S.A.",
+"tickers": [],
+"anos": "2024-2025"
+},
+"50399553000137": {
+"nome": "Concessionária Rodoanel Norte SPE S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"50564053000103": {
+"nome": "BOMBRIL S.A. - Em recuperação Judicial",
+"tickers": [
+"BOBR3",
+"BOBR4"
+],
+"anos": "2016-2026"
+},
+"50746577000115": {
+"nome": "COSAN S.A.",
+"tickers": [
+"CSAN3"
+],
+"anos": "2016-2026"
+},
+"50926955000142": {
+"nome": "VULCABRAS S.A.",
+"tickers": [
+"VULC3"
+],
+"anos": "2016-2026"
+},
+"51128999000190": {
+"nome": "NUTRIPLANT INDUSTRIA E COMERCIO S.A.",
+"tickers": [
+"NUTR3"
+],
+"anos": "2016-2026"
+},
+"51136974000138": {
+"nome": "EPR Infraestrutura PR S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"51137031000120": {
+"nome": "",
+"tickers": [],
+"anos": "2023-2026"
+},
+"51218147000193": {
+"nome": "IGUATEMI EMPRESA DE SHOPPING CENTERS S.A",
+"tickers": [
+"IGTA3"
+],
+"anos": "2016-2026"
+},
+"51430503000138": {
+"nome": "Porto Serviço S.A",
+"tickers": [],
+"anos": "2023-2026"
+},
+"51466860000156": {
+"nome": "SAO MARTINHO S.A.",
+"tickers": [
+"SMTO3"
+],
+"anos": "2016-2026"
+},
+"51742485000120": {
+"nome": "EPR Vias do Café S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"51928174000150": {
+"nome": "PLASCAR PARTICIPACOES INDUSTRIAIS S.A.",
+"tickers": [
+"B3"
+],
+"anos": "2016-2026"
+},
+"52017473000103": {
+"nome": "Azevedo & Travassos Energia S.A.",
+"tickers": [
+"AZTE3"
+],
+"anos": "2023-2026"
+},
+"52123916000132": {
+"nome": "",
+"tickers": [],
+"anos": "2020-2023"
+},
+"52270350000171": {
+"nome": "B100 S.A.",
+"tickers": [
+"B1003",
+"ADMF3"
+],
+"anos": "2023-2026"
+},
+"52475549000136": {
+"nome": "R/HOLDINGS S.A.",
+"tickers": [
+"0000"
+],
+"anos": "2023-2026"
+},
+"52548435000179": {
+"nome": "JSL S.A.",
+"tickers": [
+"JSLG3"
+],
+"anos": "2016-2026"
+},
+"52805925000103": {
+"nome": "Belora RDVC City Desenvolvimento Imobiliário S.A.",
+"tickers": [
+"CCTY3"
+],
+"anos": "2023-2025"
+},
+"52810883000107": {
+"nome": "REVEE MCO S.A.",
+"tickers": [
+"0000"
+],
+"anos": "2023-2026"
+},
+"52841191000118": {
+"nome": "REVEE S.A.",
+"tickers": [
+"RVEE3"
+],
+"anos": "2023-2026"
+},
+"53113791000122": {
+"nome": "TOTVS S.A.",
+"tickers": [
+"TOTS3"
+],
+"anos": "2016-2026"
+},
+"53153938000108": {
+"nome": "União Pet Participações S.A.",
+"tickers": [
+"AUAU3"
+],
+"anos": "2023-2026"
+},
+"53790218000153": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"54526082000131": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"55231969000165": {
+"nome": "",
+"tickers": [],
+"anos": "2024-2026"
+},
+"56444250000175": {
+"nome": "HAUSCENTER SA",
+"tickers": [],
+"anos": "2016-2026"
+},
+"56643018000166": {
+"nome": "EUCATEX S.A. INDUSTRIA E COMERCIO",
+"tickers": [
+"EUCA3",
+"EUCA4"
+],
+"anos": "2016-2026"
+},
+"56720428000163": {
+"nome": "ROMI S.A.",
+"tickers": [
+"ROMI3"
+],
+"anos": "2016-2026"
+},
+"56992423000190": {
+"nome": "BICICLETAS MONARK S.A.",
+"tickers": [
+"BMKS3"
+],
+"anos": "2016-2026"
+},
+"58056046000102": {
+"nome": "EPR Iguaçu S.A.",
+"tickers": [],
+"anos": "2025-2026"
+},
+"58070452000120": {
+"nome": "Iguá Sergipe S.A.",
+"tickers": [],
+"anos": "2024-2026"
+},
+"58119199000151": {
+"nome": "BRADSAÚDE S.A.",
+"tickers": [
+"SAUD3",
+"ODPV3"
+],
+"anos": "2016-2026"
+},
+"58239603000120": {
+"nome": "Concessionária de Rodovia Nova 381 S.A.",
+"tickers": [],
+"anos": "2025-2026"
+},
+"58430828000160": {
+"nome": "Blau Farmacêutica S.A.",
+"tickers": [
+"BLAU3"
+],
+"anos": "2017-2026"
+},
+"59105999000186": {
+"nome": "WHIRLPOOL S.A.",
+"tickers": [
+"WHRL3",
+"WHRL4"
+],
+"anos": "2016-2026"
+},
+"59115685000164": {
+"nome": "Tupi Energias Renováveis S.A.",
+"tickers": [],
+"anos": "2025-2026"
+},
+"59196897000113": {
+"nome": "Concessionária de Rodovias PRVias S.A.",
+"tickers": [],
+"anos": "2025-2026"
+},
+"59285411000113": {
+"nome": "BCO PAN S.A.",
+"tickers": [
+"BPAN4"
+],
+"anos": "2016-2025"
+},
+"59418806000147": {
+"nome": "TRACK & FIELD CO S.A.",
+"tickers": [
+"TFCO4"
+],
+"anos": "2019-2026"
+},
+"59546515000134": {
+"nome": "Fisia Comércio de Produtos Esportivos S.A.",
+"tickers": [],
+"anos": "2023-2026"
+},
+"59588111000103": {
+"nome": "Banco Votorantim S.A.",
+"tickers": [],
+"anos": "2025-2026"
+},
+"59693110000129": {
+"nome": "ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO",
+"tickers": [
+"OBTC"
+],
+"anos": "2025-2026"
+},
+"59717553000102": {
+"nome": "GRUPO MULTILASER S.A.",
+"tickers": [
+"MLAS3"
+],
+"anos": "2017-2026"
+},
+"59789545000171": {
+"nome": "POLPAR S.A.",
+"tickers": [
+"PPAR3"
+],
+"anos": "2016-2026"
+},
+"59981829000165": {
+"nome": "Rodobens SA",
+"tickers": [
+"RBNS"
+],
+"anos": "2020-2026"
+},
+"60398369000479": {
+"nome": "PARANAPANEMA S.A. - EM RECUPERAÇÃO JUDICIAL",
+"tickers": [
+"PMAM3"
+],
+"anos": "2016-2026"
+},
+"60444437000146": {
+"nome": "LIGHT SERVICOS DE ELETRICIDADE S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"60476884000187": {
+"nome": "MAHLE METAL LEVE S.A.",
+"tickers": [
+"LEVE3"
+],
+"anos": "2016-2026"
+},
+"60500139000126": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"60537263000166": {
+"nome": "ALLPARK EMPREENDIMENTOS, PARTICIPAÇÕES E SERVIÇOS S.A.",
+"tickers": [
+"ALPK3"
+],
+"anos": "2019-2026"
+},
+"60543816000193": {
+"nome": "IGUATEMI S.A.",
+"tickers": [
+"IGTI3",
+"IGTI4",
+"IGTI11"
+],
+"anos": "2016-2026"
+},
+"60637238000154": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"60643228000121": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"60651809000105": {
+"nome": "SUZANO HOLDING S.A.",
+"tickers": [
+"NEMO3",
+"NEMO5",
+"NEMO6"
+],
+"anos": "2016-2026"
+},
+"60665981000118": {
+"nome": "União Química Farmacêutica Nacional S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"60730348000166": {
+"nome": "CIA MELHORAMENTOS DE SAO PAULO",
+"tickers": [
+"MSPA3",
+"MSPA4"
+],
+"anos": "2016-2026"
+},
+"60746948000112": {
+"nome": "BCO BRADESCO S.A.",
+"tickers": [
+"BBDC3",
+"BBDC4"
+],
+"anos": "2016-2026"
+},
+"60770336000165": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"60840055000131": {
+"nome": "FLEURY S.A.",
+"tickers": [
+"FLRY3"
+],
+"anos": "2016-2026"
+},
+"60851615000153": {
+"nome": "BARDELLA S.A. INDUSTRIAS MECANICAS EM RECUPERAÇÃO JUDICIAL",
+"tickers": [
+"BDLL3",
+"BDLL4"
+],
+"anos": "2016-2026"
+},
+"60872504000123": {
+"nome": "ITAU UNIBANCO HOLDING S.A.",
+"tickers": [
+"ITUB3",
+"ITUB4"
+],
+"anos": "2016-2026"
+},
+"60884319000159": {
+"nome": "NORDON INDUSTRIAS METALURGICAS S.A.",
+"tickers": [
+"1"
+],
+"anos": "2016-2026"
+},
+"60889128000180": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"60894730000105": {
+"nome": "USINAS SID DE MINAS GERAIS S.A.-USIMINAS",
+"tickers": [
+"USIM3",
+"USIM6",
+"USIM5"
+],
+"anos": "2016-2026"
+},
+"60933603000178": {
+"nome": "CESP - CIA ENERGETICA DE SAO PAULO",
+"tickers": [],
+"anos": "2016-2026"
+},
+"60978495000150": {
+"nome": "EPR Parana S.A.",
+"tickers": [],
+"anos": "2026-2026"
+},
+"61022042000118": {
+"nome": "CONSTRUTORA ADOLPHO LINDENBERG S.A.",
+"tickers": [
+"CALI3",
+"CALI11"
+],
+"anos": "2016-2026"
+},
+"61024352000171": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"61065298000102": {
+"nome": "MANGELS INDUSTRIAL S.A.",
+"tickers": [
+"MGEL3",
+"MGEL4"
+],
+"anos": "2016-2026"
+},
+"61065751000180": {
+"nome": "ROSSI RESIDENCIAL S.A. - EM RECUPERAÇÃO JUDICIAL",
+"tickers": [
+"RSID3"
+],
+"anos": "2016-2026"
+},
+"61067161000197": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"61067901000195": {
+"nome": "ÁGUAS DO PARÁ A SPE S.A",
+"tickers": [],
+"anos": "2025-2026"
+},
+"61067902000130": {
+"nome": "ÁGUAS DO PARÁ B SPE S.A.",
+"tickers": [],
+"anos": "2025-2026"
+},
+"61067904000129": {
+"nome": "ÁGUAS DO PARÁ D SPE S.A.",
+"tickers": [],
+"anos": "2025-2026"
+},
+"61079117000105": {
+"nome": "ALPARGATAS S.A.",
+"tickers": [
+"ALPA3",
+"ALPA4"
+],
+"anos": "2016-2026"
+},
+"61080313000191": {
+"nome": "COBRASMA S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"61082004000150": {
+"nome": "MANUFATURA DE BRINQUEDOS ESTRELA S.A.",
+"tickers": [
+"ESTR4"
+],
+"anos": "2016-2025"
+},
+"61084984000120": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"61088894000108": {
+"nome": "CAMBUCI S.A.",
+"tickers": [
+"CAMB3"
+],
+"anos": "2016-2026"
+},
+"61092037000181": {
+"nome": "ETERNIT S.A.",
+"tickers": [
+"ETER3"
+],
+"anos": "2016-2026"
+},
+"61101895000145": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"61156113000175": {
+"nome": "IOCHPE MAXION S.A.",
+"tickers": [
+"MYPK3"
+],
+"anos": "2016-2026"
+},
+"61156931000178": {
+"nome": "ALIPERTI S.A.",
+"tickers": [
+"APTI3",
+"APTI4"
+],
+"anos": "2016-2026"
+},
+"61186680000174": {
+"nome": "BANCO BMG S/A",
+"tickers": [
+"BMGB4",
+"BMGB11"
+],
+"anos": "2017-2026"
+},
+"61189288000189": {
+"nome": "MARISA LOJAS S.A.",
+"tickers": [
+"022055"
+],
+"anos": "2016-2026"
+},
+"61190096000192": {
+"nome": "EUROFARMA LABORATÓRIOS S.A.",
+"tickers": [
+"EUFA"
+],
+"anos": "2020-2026"
+},
+"61192373000104": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"61351532000168": {
+"nome": "AZEVEDO E TRAVASSOS S.A.",
+"tickers": [
+"AZEV3",
+"AZEV4",
+"AZEV11"
+],
+"anos": "2016-2026"
+},
+"61374161000130": {
+"nome": "BAUMER S.A.",
+"tickers": [
+"BALM3",
+"BALM4"
+],
+"anos": "2016-2026"
+},
+"61409892000173": {
+"nome": "COMPANHIA BRASILEIRA DE ALUMÍNIO",
+"tickers": [
+"CBAV3"
+],
+"anos": "2020-2026"
+},
+"61410395000195": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"61486650000183": {
+"nome": "DIAGNOSTICOS DA AMERICA S.A.",
+"tickers": [
+"DASA3"
+],
+"anos": "2016-2026"
+},
+"61532644000115": {
+"nome": "ITAÚSA S.A.",
+"tickers": [
+"ITSA3",
+"ITSA4"
+],
+"anos": "2016-2026"
+},
+"61584140000149": {
+"nome": "REDE ENERGIA PARTICIPAÇÕES S.A.",
+"tickers": [
+"REDE3"
+],
+"anos": "2016-2026"
+},
+"61585865000151": {
+"nome": "Raia Drogasil S.A.",
+"tickers": [
+"RADL3"
+],
+"anos": "2016-2026"
+},
+"61695227000193": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"61856571000117": {
+"nome": "CIA GAS DE SAO PAULO - COMGAS",
+"tickers": [
+"CGAS3",
+"CGAS5"
+],
+"anos": "2016-2026"
+},
+"62002886000160": {
+"nome": "SAO PAULO TURISMO S.A.",
+"tickers": [
+"AHEB3",
+"AHEB5",
+"AHEB6"
+],
+"anos": "2016-2026"
+},
+"62063177000194": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"62070362000106": {
+"nome": "COMPANHIA DO METROPOLITANO DE SÃO PAULO - METRÔ",
+"tickers": [],
+"anos": "2021-2026"
+},
+"62144175000120": {
+"nome": "BCO PINE S.A",
+"tickers": [
+"PINE3",
+"PINE4"
+],
+"anos": "2016-2026"
+},
+"62232889000190": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"62258884000136": {
+"nome": "INTERCEMENT BRASIL S.A. - EM RECUPERAÇÃO JUDICIAL",
+"tickers": [],
+"anos": "2020-2025"
+},
+"62307848000115": {
+"nome": "BANCO RCI BRASIL S.A.",
+"tickers": [],
+"anos": "2016-2025"
+},
+"62984091000102": {
+"nome": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+"tickers": [
+"CSED3"
+],
+"anos": "2019-2026"
+},
+"64904295000103": {
+"nome": "CAMIL ALIMENTOS S.A.",
+"tickers": [
+"CAML3"
+],
+"anos": "2017-2026"
+},
+"65654303000173": {
+"nome": "DIBENS LEASING S.A. - ARREND.MERCANTIL",
+"tickers": [],
+"anos": "2016-2026"
+},
+"67010660000124": {
+"nome": "RNI NEGÓCIOS IMOBILIÁRIOS S.A.",
+"tickers": [
+"RDNI3"
+],
+"anos": "2016-2026"
+},
+"67437434000124": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"67571414000141": {
+"nome": "VIVER INCORPORADORA E CONSTRUTORA S.A.",
+"tickers": [
+"VIVR3",
+"VIVR11"
+],
+"anos": "2016-2026"
+},
+"67620377000114": {
+"nome": "MINERVA S.A.",
+"tickers": [
+"BEEF3",
+"BEEF11"
+],
+"anos": "2016-2026"
+},
+"68400225000179": {
+"nome": "",
+"tickers": [],
+"anos": "2021-2024"
+},
+"69720910000145": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"71208516000174": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"71476527000135": {
+"nome": "CONSTRUTORA TENDA S.A.",
+"tickers": [
+"TEND3"
+],
+"anos": "2016-2026"
+},
+"71550388000142": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"71673990000177": {
+"nome": "NATURA COSMÉTICOS S.A.",
+"tickers": [
+"NATU3"
+],
+"anos": "2016-2026"
+},
+"73178600000118": {
+"nome": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
+"tickers": [
+"CYRE3",
+"CYRE4"
+],
+"anos": "2016-2026"
+},
+"73903718000161": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2026"
+},
+"74409467000126": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2019"
+},
+"75315333000109": {
+"nome": "ATACADÃO S.A.",
+"tickers": [],
+"anos": "2016-2025"
+},
+"75609123000123": {
+"nome": "Unidas Locações e Serviços S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"76483817000120": {
+"nome": "CIA PARANAENSE DE ENERGIA - COPEL",
+"tickers": [
+"CPLE3",
+"CPLE6",
+"CPLE5"
+],
+"anos": "2016-2026"
+},
+"76484013000145": {
+"nome": "CIA SANEAMENTO DO PARANA - SANEPAR",
+"tickers": [
+"SAPR3",
+"SAPR4",
+"SAPR11"
+],
+"anos": "2016-2026"
+},
+"76535764000143": {
+"nome": "OI S.A. - EM RECUPERAÇÃO JUDICIAL",
+"tickers": [
+"OIBR3",
+"OIBR4"
+],
+"anos": "2016-2025"
+},
+"76627504000106": {
+"nome": "INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL",
+"tickers": [
+"INEP3"
+],
+"anos": "2016-2026"
+},
+"78876950000171": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"79430682000122": {
+"nome": "FARMÁCIA E DROGARIA NISSEI S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"80227184000166": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2022"
+},
+"80680093000181": {
+"nome": "Senior Sistemas S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"81106957000119": {
+"nome": "",
+"tickers": [],
+"anos": "2023-2024"
+},
+"81243735000148": {
+"nome": "POSITIVO TECNOLOGIA S.A.",
+"tickers": [
+"POSI3"
+],
+"anos": "2016-2026"
+},
+"81304727000164": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"81616807000155": {
+"nome": "Granja Faria S.A.",
+"tickers": [],
+"anos": "2022-2026"
+},
+"82120676000183": {
+"nome": "ALMEIDA JUNIOR SHOPPING CENTERS S.A.",
+"tickers": [],
+"anos": "2020-2026"
+},
+"82508433000117": {
+"nome": "CIA CATARINENSE DE AGUAS E SANEAMENTO-CASAN",
+"tickers": [
+"CASN3",
+"CASN4"
+],
+"anos": "2016-2026"
+},
+"82636986000155": {
+"nome": "TEKA-TECELAGEM KUEHNRICH S.A. - Em Recuperação Judicial",
+"tickers": [
+"TEKA3",
+"TEKA4"
+],
+"anos": "2016-2026"
+},
+"82640558000104": {
+"nome": "KARSTEN S.A.",
+"tickers": [
+"CTKA3",
+"CTKA4"
+],
+"anos": "2016-2026"
+},
+"82640632000184": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"82641325000118": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2018"
+},
+"82643537000134": {
+"nome": "ELECTRO ACO ALTONA S.A.",
+"tickers": [
+"EALT3",
+"EALT4"
+],
+"anos": "2016-2026"
+},
+"82901000000127": {
+"nome": "Intelbras S.A. Ind. de Telecomunicação Eletrônica Brasileira",
+"tickers": [
+"INTB3"
+],
+"anos": "2019-2026"
+},
+"82981929000103": {
+"nome": "CIA INDUSTRIAL SCHLOSSER S.A.",
+"tickers": [
+"SC303",
+"SCL04"
+],
+"anos": "2016-2026"
+},
+"82982075000180": {
+"nome": "TEXTIL RENAUXVIEW S.A.",
+"tickers": [
+"TRXR3",
+"TXRX4"
+],
+"anos": "2016-2026"
+},
+"83296889000123": {
+"nome": "MASSA FALIDA DA SA IND E COMERCIO CHAPECO",
+"tickers": [
+"3"
+]
+},
+"83475913000191": {
+"nome": "PBG S/A",
+"tickers": [
+"PTBL3"
+],
+"anos": "2016-2026"
+},
+"83878892000155": {
+"nome": "CENTRAIS ELET DE SANTA CATARINA S.A.",
+"tickers": [
+"CLSC3",
+"CLSC4"
+],
+"anos": "2016-2026"
+},
+"84429695000111": {
+"nome": "WEG S.A.",
+"tickers": [
+"WEGE3"
+],
+"anos": "2016-2026"
+},
+"84683374000149": {
+"nome": "TUPY S.A.",
+"tickers": [
+"TUPY3"
+],
+"anos": "2016-2026"
+},
+"84683408000103": {
+"nome": "DOHLER S.A.",
+"tickers": [
+"DOHL3",
+"DOHL4"
+],
+"anos": "2016-2026"
+},
+"84683671000194": {
+"nome": "WETZEL S.A.",
+"tickers": [
+"MWET3",
+"MWET4"
+],
+"anos": "2016-2026"
+},
+"84684455000163": {
+"nome": "Tigre S.A. Participações",
+"tickers": [],
+"anos": "2020-2026"
+},
+"84693183000168": {
+"nome": "SCHULZ S.A.",
+"tickers": [
+"SHUL3",
+"SHUL4"
+],
+"anos": "2016-2026"
+},
+"85041333000111": {
+"nome": "PORTO PONTA DO FELIX S/A",
+"tickers": [
+"0000",
+"00000"
+],
+"anos": "2016-2025"
+},
+"85778074000106": {
+"nome": "METALURGICA RIOSULENSE S.A.",
+"tickers": [
+"RSUL3",
+"RSUL4"
+],
+"anos": "2016-2026"
+},
+"86375425000109": {
+"nome": "METISA METALURGICA TIMBOENSE S.A.",
+"tickers": [
+"MTSA3",
+"MTSA4"
+],
+"anos": "2016-2026"
+},
+"86550951000150": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2023"
+},
+"87043832000173": {
+"nome": "SEIVA S.A. - FLORESTAS E INDÚSTRIAS",
+"tickers": [
+"SEIVA"
+],
+"anos": "2016-2026"
+},
+"87456562000122": {
+"nome": "JOSAPAR-JOAQUIM OLIVEIRA S.A. - PARTICIP",
+"tickers": [
+"JOPA3",
+"JOPA4"
+],
+"anos": "2016-2026"
+},
+"87762563000103": {
+"nome": "CIA HABITASUL DE PARTICIPACOES",
+"tickers": [
+"HBTS5"
+],
+"anos": "2016-2026"
+},
+"87870952000144": {
+"nome": "Borrachas Vipal S.A.",
+"tickers": [],
+"anos": "2021-2026"
+},
+"88610126000129": {
+"nome": "FRASLE MOBILITY S.A.",
+"tickers": [
+"FRAS3"
+],
+"anos": "2016-2026"
+},
+"88610191000154": {
+"nome": "MUNDIAL S.A. - PRODUTOS DE CONSUMO",
+"tickers": [
+"MNDL3"
+],
+"anos": "2016-2026"
+},
+"88611835000129": {
+"nome": "MARCOPOLO S.A.",
+"tickers": [
+"POMO3",
+"POMO4"
+],
+"anos": "2016-2026"
+},
+"88613658000110": {
+"nome": "PETTENATI S.A. INDUSTRIA TEXTIL",
+"tickers": [
+"PTNT3",
+"PTNT4"
+],
+"anos": "2016-2026"
+},
+"89086144000116": {
+"nome": "RANDONCORP S.A.",
+"tickers": [
+"RAPT3",
+"RAPT4"
+],
+"anos": "2016-2026"
+},
+"89096457000155": {
+"nome": "SLC AGRICOLA S.A.",
+"tickers": [
+"SLCE3"
+],
+"anos": "2016-2026"
+},
+"89463822000112": {
+"nome": "LUPATECH S.A",
+"tickers": [
+"LUPA3"
+],
+"anos": "2016-2026"
+},
+"89547269000104": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"89637490000145": {
+"nome": "KLABIN S.A.",
+"tickers": [
+"KLBN11"
+],
+"anos": "2016-2026"
+},
+"89723993000133": {
+"nome": "CONSTRUTORA SULTEPA S.A. - EM RECUPERAÇÃO JUDICIAL",
+"tickers": [],
+"anos": "2016-2026"
+},
+"89850341000160": {
+"nome": "GRENDENE S.A.",
+"tickers": [
+"GRND3"
+],
+"anos": "2016-2026"
+},
+"90076886000140": {
+"nome": "MINUPAR PARTICIPACOES S.A.",
+"tickers": [
+"MNPR3"
+],
+"anos": "2016-2026"
+},
+"90400888000142": {
+"nome": "BCO SANTANDER (BRASIL) S.A.",
+"tickers": [
+"SANB11",
+"SANB3",
+"SANB4"
+],
+"anos": "2016-2026"
+},
+"90441460000148": {
+"nome": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+"tickers": [
+"UCAS3"
+],
+"anos": "2016-2026"
+},
+"91333666000117": {
+"nome": "RECRUSUL S.A.",
+"tickers": [
+"RCSL3",
+"RCSL4"
+],
+"anos": "2016-2026"
+},
+"91495499000100": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2021"
+},
+"91669747000192": {
+"nome": "DM FINANCEIRA S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+"tickers": [
+"DMFN3"
+],
+"anos": "2016-2025"
+},
+"91820068000172": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2016"
+},
+"91983056000169": {
+"nome": "KEPLER WEBER S.A.",
+"tickers": [
+"KEPL3",
+"KEPL11"
+],
+"anos": "2016-2026"
+},
+"92012467000170": {
+"nome": "GRAZZIOTIN S.A.",
+"tickers": [
+"CGRA3",
+"CGRA4"
+],
+"anos": "2016-2026"
+},
+"92660570000126": {
+"nome": "TREVISA INVESTIMENTOS S.A.",
+"tickers": [
+"8192"
+],
+"anos": "2016-2026"
+},
+"92665611000177": {
+"nome": "DIMED S.A. DISTRIBUIDORA DE MEDICAMENTOS",
+"tickers": [
+"PNVL3"
+],
+"anos": "2016-2026"
+},
+"92690783000109": {
+"nome": "METALURGICA GERDAU S.A.",
+"tickers": [
+"GOAU3",
+"GOAU4"
+],
+"anos": "2016-2026"
+},
+"92693019000189": {
+"nome": "PANATLANTICA S.A.",
+"tickers": [
+"PATI3",
+"PATI4"
+],
+"anos": "2016-2026"
+},
+"92702067000196": {
+"nome": "BANCO DO ESTADO DO RIO GRANDE DO SUL SA",
+"tickers": [
+"BRSR3",
+"BRSR6",
+"BRSR5"
+],
+"anos": "2016-2026"
+},
+"92715812000131": {
+"nome": "CPFL Transmissão S.A.",
+"tickers": [],
+"anos": "2016-2026"
+},
+"92721232000157": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2024"
+},
+"92749225000163": {
+"nome": "HERCULES S.A. FABRICA DE TALHERES",
+"tickers": [
+"HETA3",
+"HETA4"
+],
+"anos": "2016-2026"
+},
+"92754738000162": {
+"nome": "LOJAS RENNER S.A.",
+"tickers": [
+"LREN3"
+],
+"anos": "2016-2026"
+},
+"92781335000102": {
+"nome": "TAURUS ARMAS S.A.",
+"tickers": [
+"TASA3",
+"TASA4"
+],
+"anos": "2016-2026"
+},
+"92791243000103": {
+"nome": "IRANI PAPEL E EMBALAGEM S.A.",
+"tickers": [
+"RANI3"
+],
+"anos": "2016-2026"
+},
+"92802784000190": {
+"nome": "CIA RIOGRANDENSE DE SANEAMENTO",
+"tickers": [],
+"anos": "2016-2026"
+},
+"92859974000143": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2017"
+},
+"92929520000100": {
+"nome": "",
+"tickers": [],
+"anos": "2016-2020"
+},
+"92934215000106": {
+"nome": "",
+"tickers": [],
+"anos": "2017-2022"
+},
+"93828986000173": {
+"nome": "CEMEPE INVESTIMENTOS S.A.",
+"tickers": [
+"713854"
+],
+"anos": "2016-2026"
+},
+"94813102000170": {
+"nome": "Três Tentos Agroindustrial S/A",
+"tickers": [
+"TTEN3"
+],
+"anos": "2020-2026"
+},
+"95426862000197": {
+"nome": "EXCELSIOR ALIMENTOS S.A.",
+"tickers": [
+"BAUH3",
+"BAUH4"
+],
+"anos": "2016-2026"
+},
+"96298013000168": {
+"nome": "PACAEMBU CONSTRUTORA S.A.",
+"tickers": [],
+"anos": "2019-2026"
+},
+"96418264021802": {
+"nome": "Lojas Quero Quero S.A.",
+"tickers": [
+"LJQQ3"
+],
+"anos": "2019-2026"
+},
+"97191902000194": {
+"nome": "CONSERVAS ODERICH S.A.",
+"tickers": [
+"ODER3",
+"ODER4"
+],
+"anos": "2016-2026"
+},
+"97837181000147": {
+"nome": "DEXCO S.A.",
+"tickers": [
+"DXCO3"
+],
+"anos": "2016-2026"
+}
+}
+}
